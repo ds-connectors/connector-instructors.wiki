@@ -1,4 +1,4 @@
-# Managing resources and data on the cluster
+## Managing resources and data on the cluster
 This is a quick guide on how many resources we have on the cluster, and what considerations you should take in designing your course materials.
 
 # General tips
