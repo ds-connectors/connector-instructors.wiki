@@ -1,6 +1,6 @@
 # Getting Started as a Connector Instructor
 This is a collection of information that is meant to be useful for new and existing connector instructors.
-this is my edit
+
 ## Quick Links
 
 * [Workflow](https://github.com/data-8/connector-instructors/wiki/Workflow) describes how to create, distribute, and collect class materials with jupyterhub
