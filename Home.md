@@ -1,24 +1,12 @@
-# Getting Started as a Connector Instructor
-This is a collection of information that is meant to be useful for new and existing connector instructors.
+This wiki is a collection of information that is meant to be useful for new and existing connector instructors. It contains information for setting up your connector course, a bit about the technical infrastructure that we're using, and pointers to help you in your teaching. There is also a collection of scripts, example jupyter notebooks, and tutorials [here](https://github.com/data-8/connector-instructors) (or click on the `code` tab above).
 
-## Quick Links
+Some of the material is still under development. If you have a question about something, or a suggestion for something to add, please open an issue by clicking on the `issues` tab, then clicking `new issue`. The pages listed below have a decent amount of information. The pages listed to the right may or may not be useful yet.
 
 * [Workflow](https://github.com/data-8/connector-instructors/wiki/Workflow) describes how to create, distribute, and collect class materials with jupyterhub
 * [FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ) contains commonly-asked questions from connector instructors.
 * [Resources](https://github.com/data-8/connector-instructors/wiki/Resources) has information about computational resources in data8
 
-# Interactive notebooks
-If you're interested in running the tutorials or examples for the `connectortools` module, click the image below to enter an interactive browsing session.
-
-[![Binder](http://mybinder.org/badge.svg)](http://mybinder.org:/repo/data-8/connector-instructors)
-
-## Points of contact
-
-**Sam Lau** (samlau95@gmail.com) and **Chris Holdgraf** (choldgraf@berkeley.edu) are your current points of contact about issues and questions you may have as a connector instructor. Email us with questions or [ping us on slack][slack].
-
-[slack]: https://data8-connectors.slack.com/messages/general/
-
-## Who is this for?
+# Who is this for?
 
 These guides are intended for connector instructors interested in creating
 material that utilizes the same infrastructure as the main course.
@@ -30,27 +18,9 @@ guide is for you. Follow the links above to find this information.
 [ipython]: http://ipython.org/notebook.html
 [datascience]: https://github.com/data-8/datascience
 
-If you do not want to use this infrastructure that's fine by us. We'd be happy
-to help you in whatever capacity we can.
+# Points of contact
 
-## Setup
+**Sam Lau** (samlau95@gmail.com) and **Chris Holdgraf** (choldgraf@berkeley.edu) are your current points of contact about issues and questions you may have as a connector instructor. Email us with questions or [ping us on slack][slack].
 
-If you run into issues or questions with any of these steps, contact Sam or
-Chris with your issue(s). It's our responsibility to make sure you have access
-to the needed websites.
+[slack]: https://data8-connectors.slack.com/messages/general/
 
-You'll need an account on https://data8.berkeley.edu/ . You should be able to
-log in to that site with your @berkeley.edu email address. If you run into a:
-
-![screenshot 2016-01-17 10 41 37](https://cloud.githubusercontent.com/assets/2468904/12379069/6dd0cf96-bd07-11e5-9261-18f99528f050.png)
-
-This means that you don't have access yet. Ping either Sam or Chris.
-
-You'll also need an account on [Github][github] and the ability to push to the
-Github repo associated with your connector course.
-
-[Github][github] is a website that hosts code and files. A repository on Github
-holds the files for a specific project. Each connector class has a repository.
-If you don't know what your repository is, contact Sam.
-
-[github]: https://github.com/
