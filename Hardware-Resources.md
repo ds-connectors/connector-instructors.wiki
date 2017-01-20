@@ -1,17 +1,6 @@
 ## Managing resources and data on the cluster
 This is a quick guide on how many resources we have on the cluster, and what considerations you should take in designing your course materials.
 
-# General tips
-* Run your code from start to finish in one go before pushing it to students. This ensures that it runs in a timely fashion, and that you aren't baking memory issues into the code itself.
-* Always run the code on the cluster before distributing it, just in case you haven't accounted for some hardware or library restriction on the cluster.
-
-# Libraries and packages
-To install a new package that all students will have access to, create a new issue in the `connector-instructors` repo and flag the jupyterhub administrator (currently Ryan Lovett). Attach (or point to) a small notebook that uses this package. We'll try to integrate any additional libraries that your notebook specifies. The more lead time we have the better.
-
-Alternatively, it is possible to install packages directly to the data8 cluster. The only trick is that it must be done to your *user* directory, which is generally not the default when using something like `pip`. If you get permissions errors when using `pip`, it's usually because you're trying to write to the base cluster directory, not your user directory.
-
-> When we do update the single user server with new software, it requires that students stop and start their server.
-
 # CPU restrictions
 While CPU will restrict how fast your code runs, it's usually not the bottleneck on the cluster. Obviously you want to limit the complexity of the analyses you'd like students to run, and a good rule of thumb is to try and simplify analyses / datasets, and then discuss how they'd be scaled up. For example, running simple machine learning on in-memory data is probably fine. Fitting a multi-layer neural network on multiple batches of data is probably going to take a long time.
 
