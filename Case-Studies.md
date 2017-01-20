@@ -1,0 +1,1 @@
+This page will (eventually) have descriptions of previous "connector" courses, with the goal of providing inspiration for instructors moving forward.
