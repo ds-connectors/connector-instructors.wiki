@@ -1,0 +1,1 @@
+This page may have tips and general suggestions for effectively teaching a connector course. It is meant as a set of suggestions, not a mandate for how to teach one's class.
