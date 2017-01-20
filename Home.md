@@ -4,7 +4,8 @@ Some of the material is still under development. If you have a question about so
 
 * [Workflow](https://github.com/data-8/connector-instructors/wiki/Workflow) describes how to create, distribute, and collect class materials with jupyterhub
 * [FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ) contains commonly-asked questions from connector instructors.
-* [Resources](https://github.com/data-8/connector-instructors/wiki/Resources) has information about computational resources in data8
+* [Software Resources](https://github.com/data-8/connector-instructors/wiki/Software-Resources) has information about the software we use in data8, as well as the process for setting up your course with the server.
+* [Hardware Resources](https://github.com/data-8/connector-instructors/wiki/Hardware-Resources) has information for the computational limitations and tools available to you (and your students)
 
 # Who is this for?
 
