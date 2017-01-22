@@ -1,5 +1,5 @@
 ## Managing resources and data on the cluster
-This is a quick guide on how many resources we have on the cluster, and what considerations you should take in designing your course materials.
+This is a quick guide on how many resources we have on the cluster, and what considerations you should take in designing your course materials. Each user instance has roughly **1 CPU, 10GB storage, and 2GB memory**.
 
 # General Overview
 Jupyterhub is organized into nodes (computers), each of which has several CPUs and a finite amount of memory. Each student also has disk space on the jupyterhub cluster. When people go to the `datahub.berkeley.edu` address, jupyterhub will create an instance of python + all class materials, and will reserve a CPU for them to run code. There are ~8 CPUs for each node, and they are shared by all the users currently logged-in to that node.
@@ -18,7 +18,7 @@ Memory management is tricky on the cluster. Currently there is 2GB for each stud
 * If all other notebooks are closed and you're *still* running out of memory, then **log out and log back in** to your jupyterhub account. This will close your session and then start a new one. There have been reports of stray memory being taken up by python even though processes have finished running.
 
 # Storing data and I/O
-Each user has 10GB of storage available to them. If you've got data that you want students to use, you have 3 options:
+If you've got data that you want students to use, you have 3 options:
 
 1. Package the data with a github repository. (works if the data is relatively small and won't be modified)
 2. Host the data online somewhere and have students download it. (useful for medium-sized data, and often works well with a helper function you write, e.g. `download_dataset(url)`)
