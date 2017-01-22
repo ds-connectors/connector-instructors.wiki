@@ -12,7 +12,7 @@
 [Couse Software](https://github.com/data-8/connector-instructors/wiki/Software-Resources)
 
 # Class structure
-[Workflows](https://github.com/data-8/connector-instructors/wiki/Workflow) describes how to create, distribute, and collect class materials on our servers with jupyterhub
+[Workflows](https://github.com/data-8/connector-instructors/wiki/Workflow)
 
 [Case Studies](https://github.com/data-8/connector-instructors/wiki/Case-Studies)
 
