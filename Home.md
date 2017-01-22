@@ -1,12 +1,5 @@
 This wiki is a collection of information that is meant to be useful for new and current connector instructors, especially on the technical/computing side of things. It contains information for setting up your connector course, a bit about the technical infrastructure that we're using, and pointers to help you in your teaching. There is also a collection of useful little scripts for doing routine things, some example jupyter notebooks, and tutorials for you [here](https://github.com/data-8/connector-instructors) (or click on the `code` tab above).
 
-The pages listed immediately below have a decent amount of information. The pages listed over to the right may or may not be useful yet. They'll get more useful as we go.
-
-* [Workflow](https://github.com/data-8/connector-instructors/wiki/Workflow) describes how to create, distribute, and collect class materials on our servers with jupyterhub
-* [FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ) contains commonly-asked questions from connector instructors.
-* [Software Resources](https://github.com/data-8/connector-instructors/wiki/Software-Resources) has information about the software we use in data8, as well as the process for setting up your course with the server.
-* [Hardware Resources](https://github.com/data-8/connector-instructors/wiki/Hardware-Resources) has information for the computational limitations and tools available to you (and your students)
-
 # Interactive notebooks
 If you're interested in running the tutorials or examples for the [`connectortools`](https://github.com/data-8/connector-instructors) module, click the image below to enter an interactive browsing session.
 
