@@ -18,12 +18,3 @@ guide is for you. Follow the links above to find this information.
 
 [ipython]: http://ipython.org/notebook.html
 [datascience]: https://github.com/data-8/datascience
-
-# Points of contact
-
-For the moment, **Sam Lau** (samlau95@gmail.com) and **Chris Holdgraf** (choldgraf@berkeley.edu) are your points of contact about issues and questions you may have as a connector instructor that go beyond what your course assistant can answer. Email us with questions or [ping us on slack][slack] (if you like slack).
-
-[slack]: https://data8-connectors.slack.com/messages/general/
-
-In Spring 2017 we're adding new team members to support connector instructors and connector assistants. We'll update this page as soon as they're available to help.
-
