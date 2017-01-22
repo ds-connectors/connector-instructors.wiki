@@ -1,5 +1,3 @@
-# Workflow
-
 Here's a rough overview of the workflow we use in the main class. Feel free to add/remove steps as fit for
 your course.
 
