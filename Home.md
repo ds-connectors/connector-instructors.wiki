@@ -14,7 +14,7 @@ material that utilizes the same technology infrastructure as the Foundations (Da
 
 Specifically, if you would like to use [**Jupyter notebooks**][ipython] and
 optionally the [**`datascience`**][datascience] package (in python) in your course, this
-guide is for you. Follow the links above to find this information.
+guide is for you. Follow the links to the right to find this information.
 
 [ipython]: http://ipython.org/notebook.html
 [datascience]: https://github.com/data-8/datascience
