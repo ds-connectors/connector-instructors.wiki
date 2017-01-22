@@ -4,6 +4,8 @@
 
 [FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)
 
+[Contacts/Support](https://github.com/data-8/connector-instructors/wiki/Contacts)
+
 # Infrastructure
 [Course Hardware](https://github.com/data-8/connector-instructors/wiki/Hardware-Resources)
 
