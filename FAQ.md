@@ -3,7 +3,10 @@ If you have a question that isn't answered here or in the guide, either open an 
 # Course / teaching materials
 **Q: Where can I find old materials for this course?**
     
-> A: See http://data8.org/fa15/ for the set of materials from Fall 2015. It contains links to topics covered, sample notebooks, homeworks, etc.
+> A: Here's a list of older versions of the main data8 class. They contain links to topics covered, sample notebooks, homeworks, etc.
+  * [2016 - Fall](data8.org/fa16)
+  * [2016 - Spring](data8.org/sp16)
+  * [2015 - Fall](http://data8.org/fa15/)
 
 **Q: Where can I find some example notebooks?**
     
