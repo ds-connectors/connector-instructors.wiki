@@ -7,6 +7,11 @@ The pages listed immediately below have a decent amount of information. The page
 * [Software Resources](https://github.com/data-8/connector-instructors/wiki/Software-Resources) has information about the software we use in data8, as well as the process for setting up your course with the server.
 * [Hardware Resources](https://github.com/data-8/connector-instructors/wiki/Hardware-Resources) has information for the computational limitations and tools available to you (and your students)
 
+# Interactive notebooks
+If you're interested in running the tutorials or examples for the [`connectortools`](https://github.com/data-8/connector-instructors) module, click the image below to enter an interactive browsing session.
+
+[![Binder](http://mybinder.org/badge.svg)](http://mybinder.org:/repo/data-8/connector-instructors)
+
 Some of the material is still under development. If you have a question about something, or a suggestion for something to add, please open an issue by clicking on the `issues` tab, then clicking `new issue`. Or if you're really not GitHub-savvy, feel free to ask your connector assistant to do that for you, or contact us (at the bottom of this page).
 
 # Who is this for?
