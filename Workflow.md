@@ -1,7 +1,6 @@
 # Workflow
 
-Here's a rough overview of the workflow we use in the main class. We'll base the
-rest of this tutorial on these steps. Feel free to add/remove steps as fit for
+Here's a rough overview of the workflow we use in the main class. Feel free to add/remove steps as fit for
 your course.
 
 Click a link to jump to that section of this guide.
