@@ -1,14 +1,18 @@
 # Main
-* [Home](https://github.com/data-8/connector-instructors/wiki)
-* [FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)
 
-**Infrastructure**
-* [Course Hardware](https://github.com/data-8/connector-instructors/wiki/Hardware-Resources)
-* [Couse Software](https://github.com/data-8/connector-instructors/wiki/Software-Resources)
+[Home](https://github.com/data-8/connector-instructors/wiki)
 
-**Class structure**
-* [Workflows](https://github.com/data-8/connector-instructors/wiki/Workflow)
-* [Case Studies](https://github.com/data-8/connector-instructors/wiki/Case-Studies)
+[FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)
 
-**In progress**
-* [Teaching Tips](https://github.com/data-8/connector-instructors/wiki/Teaching-Tips)
+# Infrastructure
+[Course Hardware](https://github.com/data-8/connector-instructors/wiki/Hardware-Resources)
+
+[Couse Software](https://github.com/data-8/connector-instructors/wiki/Software-Resources)
+
+# Class structure
+[Workflows](https://github.com/data-8/connector-instructors/wiki/Workflow)
+
+[Case Studies](https://github.com/data-8/connector-instructors/wiki/Case-Studies)
+
+# In progress
+[Teaching Tips](https://github.com/data-8/connector-instructors/wiki/Teaching-Tips)
