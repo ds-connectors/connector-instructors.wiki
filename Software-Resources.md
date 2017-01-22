@@ -6,6 +6,7 @@
 Each user will have several packages for scientific computing installed by default. However, many connectors wish to packages specific to their class.
 
 There are two main options to install packages on the cluster. Choose the one that is best suited for your needs:
+
 1. To install a new package that all students will automatically have access to, create a new issue in the `connector-instructors` repo and flag the jupyterhub administrator (currently Ryan Lovett). Attach (or point to) a small notebook that uses this package. We'll try to integrate any additional libraries that your notebook specifies. The more lead time we have the better. This can be a little clunky if you want to update a package on a regular basis.
 2. Install packages directly to the data8 cluster in each user session. In this case packages must be installed to your *user* directory. If you get permissions errors when using `pip`, it's usually because you're trying to write to the base cluster directory, not your user directory. Check out the `connectortools` module for a function called [`install_package`](https://github.com/data-8/connector-instructors/blob/master/connectortools/utils.py) that makes this straightforward.
 
