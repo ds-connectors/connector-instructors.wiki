@@ -1,4 +1,4 @@
-**Main**
+# Main
 * [Home](https://github.com/data-8/connector-instructors/wiki)
 * [FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)
 
