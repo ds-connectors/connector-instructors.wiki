@@ -1,5 +1,4 @@
-Here's a rough overview of the workflow we use in the main class. Feel free to add/remove steps as fit for
-your course.
+Here's a rough overview of the workflow that's used in Data 8 to create, distribute, and collect student notebooks. Feel free to add/remove steps as fit for your course.
 
 Click a link to jump to that section of this guide.
 
@@ -118,7 +117,7 @@ If you are not familiar with `git`/Github, follow the instructions below.
 
         ERROR: Permission to data-8/some-connector.git denied
 
-    Contact Sam. This means that you don't have the right access to Github.
+    Contact our support team. This means that you don't have the right access to Github.
 
 5. Verify that you can access your file by visiting
 `http://data8.org/<repo_name>/<file_name>`. For example, for the `Demo2.ipynb`
