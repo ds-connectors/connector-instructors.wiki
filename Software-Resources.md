@@ -2,6 +2,16 @@
 * Run your code from start to finish in one go before pushing it to students. This ensures that it runs in a timely fashion, and that you aren't baking memory issues into the code itself.
 * Always run the code on the cluster before distributing it, just in case you haven't accounted for some hardware or library restriction on the cluster.
 
+# Using github for your course
+If you'd like to use github to handle your course materials (and to create interact links), you'll need an account on [Github][github] and the ability to push to the Github repo associated with your connector course.
+
+[Github][github] is a website that hosts code and files (it is the site you are currently visiting). A repository on Github
+holds the files for a specific project. Each connector class has a repository. If you don't know what your repository is and you'd like to know, contact the datahub team.
+
+## Creating interact links
+It is possible to create a link that will automatically pull new files into a student jupyterhub instance from your class github repository. See the [`url_to_interact`](https://github.com/data-8/connector-instructors/blob/master/connectortools/utils.py) function in the `connectortools` module. There is also a demo in the [`connectortools` binder](http://mybinder.org/repo/data-8/connector-instructors/notebooks/examples/create_interact_link.ipynb) to show how this is done.
+[github]: https://github.com/
+
 # Installing Libraries and packages
 Each user will have several packages for scientific computing installed by default. However, many connectors wish to packages specific to their class.
 
@@ -22,13 +32,3 @@ log in to that site with your @berkeley.edu email address. If you run into a:
 ![screenshot 2016-01-17 10 41 37](https://cloud.githubusercontent.com/assets/2468904/12379069/6dd0cf96-bd07-11e5-9261-18f99528f050.png)
 
 This means that you don't have access yet. Ping the datahub team.
-
-## Using github for your course
-If you'd like to use github to handle your course materials (and to create interact links), you'll need an account on [Github][github] and the ability to push to the Github repo associated with your connector course.
-
-[Github][github] is a website that hosts code and files (it is the site you are currently visiting). A repository on Github
-holds the files for a specific project. Each connector class has a repository. If you don't know what your repository is and you'd like to know, contact the datahub team.
-
-## Creating interact links
-It is possible to create a link that will automatically pull new files into a student jupyterhub instance from your class github repository. See the [`url_to_interact`](https://github.com/data-8/connector-instructors/blob/master/connectortools/utils.py) function in the `connectortools` module. There is also a demo in the [`connectortools` binder](http://mybinder.org/repo/data-8/connector-instructors/notebooks/examples/create_interact_link.ipynb) to show how this is done.
-[github]: https://github.com/
