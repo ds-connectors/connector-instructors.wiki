@@ -6,7 +6,7 @@ To go straight to the code, go [here](https://github.com/data-8/connector-instru
 
 # Who is this for?
 
-This guide is for connector instructors and course staff interested in creating xoueaw
+This guide is for connector instructors and course staff interested in creating course
 material that uses the same technology infrastructure as the Foundations (Data 8) course.
 
 Specifically, if you want to use [**Jupyter notebooks**][ipython] and
