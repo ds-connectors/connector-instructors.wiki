@@ -8,4 +8,4 @@
 
 **Aspen Hsu** (aspenhsu@berkeley.edu) leads the Connector Assistants, who can help you with many of these tools.
 
-**Ryan Lovett** (rylo@berkeley.edu) is our fabulous systems administrator. He's the one who provides your underlying computing power.
+**Ryan Lovett** (rylo@berkeley.edu) is our fabulous cluster administrator. He's the one who provides your underlying computing power.
