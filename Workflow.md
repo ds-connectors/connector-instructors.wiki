@@ -1,3 +1,9 @@
+There are many ways to use the JupyterHub infrastructure to teach your connector course. This page is a place to store some attempts at crystallizing a workflow derived from past connectors. If you'd like to share your particular workflow, please add a link to the list below.
+
+## Past Connector Workflows
+* [Patty Frontera's workflow](https://github.com/data-8/geospatial-connector/blob/gh-pages/notes/new_notebook.md) on using notebooks on the cluster
+
+## The main course workflow
 Here's a rough overview of the workflow that's used in Data 8 to create, distribute, and collect student notebooks. Feel free to add/remove steps as fit for your course.
 
 Click a link to jump to that section of this guide.
