@@ -1,7 +1,7 @@
 # Main
 
 [Home](https://github.com/data-8/connector-instructors/wiki)  
-[FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)  
+[Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)  
 [Contacts/Support](https://github.com/data-8/connector-instructors/wiki/Contacts)
 
 # Infrastructure
