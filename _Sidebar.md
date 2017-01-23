@@ -5,8 +5,8 @@
 [Contacts/Support](https://github.com/data-8/connector-instructors/wiki/Contacts)
 
 # Infrastructure
+[Course Software](https://github.com/data-8/connector-instructors/wiki/Software-Resources)
 [Course Hardware](https://github.com/data-8/connector-instructors/wiki/Hardware-Resources)  
-[Couse Software](https://github.com/data-8/connector-instructors/wiki/Software-Resources)
 
 # Class structure
 [Workflows](https://github.com/data-8/connector-instructors/wiki/Workflow)  
