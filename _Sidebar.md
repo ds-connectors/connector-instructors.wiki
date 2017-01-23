@@ -10,7 +10,7 @@
 [Course Hardware](https://github.com/data-8/connector-instructors/wiki/Hardware-Resources)  
 
 # Class structure
-[Workflows](https://github.com/data-8/connector-instructors/wiki/Workflow)  
+[Workflow](https://github.com/data-8/connector-instructors/wiki/Workflow)  
 [Case Studies](https://github.com/data-8/connector-instructors/wiki/Case-Studies)  
 
 # In progress
