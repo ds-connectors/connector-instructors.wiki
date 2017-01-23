@@ -1,3 +1,5 @@
+# What's here?
+
 **This guide collects useful information for Data Science connector courses**, especially on the technical/computing side of things. It contains information about setting up your connector course and the technical infrastructure. There are useful scripts for doing routine things, some example jupyter notebooks, tutorials, and teaching pointers.
 
 **To navigate the guide**, follow the links to the right.
