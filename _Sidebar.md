@@ -2,15 +2,15 @@
 
 [Home](https://github.com/data-8/connector-instructors/wiki)  
 [Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)  
-[Contacts/Support](https://github.com/data-8/connector-instructors/wiki/Contacts)
+[Contacts/Support](https://github.com/data-8/connector-instructors/wiki/Contacts)  
 
 # Infrastructure
-[Course Software](https://github.com/data-8/connector-instructors/wiki/Software-Resources)
+[Course Software](https://github.com/data-8/connector-instructors/wiki/Software-Resources)  
 [Course Hardware](https://github.com/data-8/connector-instructors/wiki/Hardware-Resources)  
 
 # Class structure
 [Workflows](https://github.com/data-8/connector-instructors/wiki/Workflow)  
-[Case Studies](https://github.com/data-8/connector-instructors/wiki/Case-Studies)
+[Case Studies](https://github.com/data-8/connector-instructors/wiki/Case-Studies)  
 
 # In progress
-[Teaching Tips](https://github.com/data-8/connector-instructors/wiki/Teaching-Tips)
+[Teaching Tips](https://github.com/data-8/connector-instructors/wiki/Teaching-Tips)  
