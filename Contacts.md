@@ -1,4 +1,4 @@
-# Main Points of contact
+# Main points of contact
 
 **Chris Holdgraf** (choldgraf@berkeley.edu) and **Sam Lau** (samlau95@gmail.com) are (for the moment) your points of contact about technical issues and questions beyond what your connector assistant can answer. Email us with questions or [ping us on slack][slack] (if you like slack).
 
