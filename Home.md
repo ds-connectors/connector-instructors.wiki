@@ -1,13 +1,17 @@
-This wiki collects information that is meant to be useful for Data Science connector courses, especially on the technical/computing side of things. It contains information for _setting up your connector course_, a bit about the _technical infrastructure_ we're using, and _teaching pointers_ to help in your pedagogy. There is also a collection of useful _scripts_ for doing routine things, some example _jupyter notebooks_, and _tutorials_ for you [here](https://github.com/data-8/connector-instructors) (or click on the `code` tab above).
+**This guide collects useful information for Data Science connector courses**, especially on the technical/computing side of things. It contains information about setting up your connector course and the technical infrastructure. There are useful scripts for doing routine things, some example jupyter notebooks, tutorials, and teaching pointers.
+
+To navigate the guide, follow the links to the right.
+
+To go straight to the code, go [here](https://github.com/data-8/connector-instructors) (or click on the `code` tab above).
 
 # Who is this for?
 
-This guide is intended for connector instructors and course staff interested in creating
+This guide is for connector instructors and course staff interested in creating xoueaw
 material that uses the same technology infrastructure as the Foundations (Data 8) course.
 
-Specifically, if you would like to use [**Jupyter notebooks**][ipython] and
+Specifically, if you want to use [**Jupyter notebooks**][ipython] and
 optionally the [**`datascience`**][datascience] package (in python) in your course, this
-guide is for you. **Follow the links to the right** to find this information.
+guide is for you.
 
 [ipython]: http://ipython.org/notebook.html
 [datascience]: https://github.com/data-8/datascience
