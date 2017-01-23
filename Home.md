@@ -9,8 +9,8 @@ To go straight to the code, go [here](https://github.com/data-8/connector-instru
 This guide is for connector instructors and course staff interested in creating course
 material that uses the same technology infrastructure as the Foundations (Data 8) course.
 
-Specifically, if you want to use [**Jupyter notebooks**][ipython] and
-optionally the [**`datascience`**][datascience] package (in python) in your course, this
+Specifically, if you want to use [Jupyter notebooks][ipython] and
+optionally the [`datascience`][datascience] package (in python) in your course, this
 guide is for you.
 
 [ipython]: http://ipython.org/notebook.html
