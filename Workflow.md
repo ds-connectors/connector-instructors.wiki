@@ -135,11 +135,11 @@ on a persisting issue.
 Once your notebook is uploaded to Github, you can give your students links that
 work like the Interact buttons in the textbook.
 
-**Automatically creating a link** can be done with [this jupyter notebook](http://mybinder.org/repo/choldgraf/connector-instructors/ntbk/url_to_interact.ipynb). This will open a mini python session along with a function we've written to make creating interact links easy.
+**Automatically creating a link** can be done with [this jupyter notebook](http://mybinder.org/repo/data-8/connector-instructors/notebooks/examples/create_interact_link.ipynb). This will open a mini python session along with a function we've written to make creating interact links easy.
 
 Alternatively, manually create a link like the following:
 
-    https://datahub.berkeley.edu/user-redirect/interact?repo=<repo_name>&path=<path_name>
+    http://datahub.berkeley.edu/user-redirect/interact?repo=<repo_name>&path=<path_name>
 
 Where the `<repo_name>` is replaced with your repo name and `<path_name>` is
 replaced with the path to a file or folder in the repo.
