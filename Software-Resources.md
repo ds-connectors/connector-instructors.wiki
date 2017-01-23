@@ -30,5 +30,5 @@ If you'd like to use github to handle your course materials (and to create inter
 holds the files for a specific project. Each connector class has a repository. If you don't know what your repository is and you'd like to know, contact the datahub team.
 
 ## Creating interact links
-It is possible to create a link that will automatically pull new files into a student jupyterhub instance from your class github repository. See the [`url_to_interact`](https://github.com/data-8/connector-instructors/blob/master/connectortools/utils.py) function in the `connectortools` module. There is also a demo in the `connectortools` binder to show how this is done.
+It is possible to create a link that will automatically pull new files into a student jupyterhub instance from your class github repository. See the [`url_to_interact`](https://github.com/data-8/connector-instructors/blob/master/connectortools/utils.py) function in the `connectortools` module. There is also a demo in the [`connectortools` binder](http://mybinder.org/repo/data-8/connector-instructors/examples/create_interact_link.ipynb) to show how this is done.
 [github]: https://github.com/
