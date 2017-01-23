@@ -21,5 +21,5 @@ If you're interested in running the tutorials or examples for the [`connectortoo
 
 # Status
 
-Some of the material is still under development. If you have a question about something, or a suggestion for something to add, please open an issue by clicking on the `issues` tab, then clicking `new issue`. Or if you're really not GitHub-savvy, feel free to ask your connector assistant to do that for you, or contact us (at the bottom of this page).
+Some of the material is still under development. If you have a question about something, or a suggestion for something to add, please open an issue by clicking on the `issues` tab, then clicking `new issue`. Or if you're really not GitHub-savvy, feel free to ask your connector assistant to do that for you, or contact us (menu to the right).
 
