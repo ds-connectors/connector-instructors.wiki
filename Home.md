@@ -1,6 +1,6 @@
 # What's here?
 
-**This guide collects useful information for Data Science connector courses**, especially on the technical/computing side of things. It contains information about setting up your connector course and the technical infrastructure. There are useful scripts for doing routine things, some example jupyter notebooks, tutorials, and teaching pointers.
+**This guide collects useful information for Data Science connector courses**, especially on the technical/computing side of things. It contains information about setting up your connector course and the technical infrastructure. There are useful scripts for doing routine things, some example Jupyter notebooks, tutorials, and teaching pointers.
 
 **To navigate the guide**, follow the links to the right.
 
@@ -36,5 +36,5 @@ If you're interested in running the tutorials or examples for the [`connectortoo
 
 # Status
 
-Some of the material is still under development. If you have a question or suggestion for something to add, please open an issue by clicking on the `issues` tab, then clicking `new issue`. Or if you're really not GitHub-savvy, feel free to ask your connector assistant to do that for you, or contact us (menu to the right).
+Some of the material in this wiki is still under development. If you have any questions or suggestions for what to add, you can reach out to your connector assistant or [contact us on Piazza](https://piazza.com/berkeley/other/cs97). 
 
