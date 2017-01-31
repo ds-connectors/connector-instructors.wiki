@@ -1,12 +1,7 @@
 # Main points of contact
 
-**Chris Holdgraf** (choldgraf@berkeley.edu) and **Sam Lau** (samlau95@gmail.com) are (for the moment) your points of contact about technical issues and questions beyond what your connector assistant can answer. Email us with questions or [ping us on slack][slack] (if you like slack).
+If you have any questions that were not answered by this wiki, please contact your connector assistant(s) to see if they can resolve the issue.
 
-[slack]: https://data8-connectors.slack.com/messages/general/
+If you are still unable to solve the problem, don't hesitate to [contact us on Piazza][piazza]! Piazza is a site that allows users to ask questions regarding a topic, both publicly (visible to anyone who joins the Piazza) and privately (only visible to DSEP staff). Users can also refer to answers for previous questions and answer questions that others have. This Piazza is intended for connector instructors and connector assistants. DSEP support staff is monitoring the Piazza and will respond to all questions promptly.
 
-**Ryan Lovett** (rylo@berkeley.edu) is our fabulous cluster administrator. He's the one who provides your underlying computing power and can answer hub setup questions specific to your needs. **Yuvi Panda** (yuvipanda@gmail.com) develops some of our solutions and is particularly interested in finding generic solutions to specific problems connector instructors / students might have.
-
-**Cathryn Carson** (clcarson@berkeley.edu) handles administrative and curricular matters for the Data Science education program, maintains the ds-connector-instructors Google group, and steers questions to the right person.
-
-**Aspen Hsu** (aspenhsu@berkeley.edu) leads the Connector Assistants, who can help you with many of these tools.
-
+[piazza]: piazza.com/berkeley/other/cs97
