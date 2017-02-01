@@ -21,6 +21,9 @@ There are two main options to install packages on the cluster. Choose the one th
 
 > Whenever a package is updated to a new version, students should restart their kernel. If you updated the package by contacting the datahub tech crew, it requires that students stop and start their server.
 
+# `datascience` package documentation
+The `datascience` package was written for use in Berkeley’s Data Science courses and contains useful functionality for investigating and graphically displaying data. There is [detailed documentation](https://http://data8.org/datascience/) available on Tables, Maps, and other components of the `datascience` package.
+
 # General tips
 * Run your code from start to finish in one go before pushing it to students. This ensures that it runs in a timely fashion, and that you aren't baking memory issues into the code itself.
 * Always run the code on the cluster before distributing it, just in case you haven't accounted for some hardware or library restriction on the cluster.
