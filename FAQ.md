@@ -22,7 +22,7 @@ If you have a question that isn't answered here or in the guide, either open an 
 **Q: Where can I find some example notebooks?**
     
 > A: **Example notebooks:** For examples of notebooks, you can see
-the (table demos)(demos) or find all raw notebooks for the textbook [here](https://github.com/data-8/textbook/tree/gh-pages/notebooks). The Foundations class uses notebooks for lectures, labs, and projects.
+the [table demos](https://github.com/deculler/TableDemos) or find all raw notebooks for the textbook [here](https://github.com/data-8/textbook/tree/gh-pages/notebooks). The `.ipynb` files on these pages are the ones of interest. The Foundations class uses notebooks for lectures, labs, and projects.
 
 **Q: How can I more closely follow the Data 8 class material?**
     
