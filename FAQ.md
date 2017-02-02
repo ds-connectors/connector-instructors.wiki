@@ -1,4 +1,4 @@
-If you have a question that isn't answered here or in the guide, either open an issue in this repository, ask on the [Slack chatroom](https://data8-connectors.slack.com/messages/general/), or email the connector assistants.
+If you have any questions that are not answered by this wiki, you can reach out to your connector assistant or [contact us on Piazza](https://piazza.com/berkeley/other/cs97). 
 
 # Course / teaching materials
 
