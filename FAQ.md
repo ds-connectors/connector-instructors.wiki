@@ -1,4 +1,4 @@
-If you have any questions that are not answered by this wiki, you can reach out to your connector assistant or [contact us on Piazza](https://piazza.com/berkeley/other/cs97). 
+If you have any questions that are not answered by this wiki, you can reach out to your connector associate or [contact us on Piazza](https://piazza.com/berkeley/other/cs97). 
 
 # Course / teaching materials
 
