@@ -36,5 +36,5 @@ If you're interested in running the tutorials or examples for the [`connectortoo
 
 # Status
 
-Some of the material in this wiki is still under development. If you have any questions or suggestions for what to add, you can reach out to your connector assistant or [contact us on Piazza](https://piazza.com/berkeley/other/cs97). 
+Some of the material in this wiki is still under development. If you have any questions or suggestions for what to add, you can reach out to your connector associate or [contact us on Piazza](https://piazza.com/berkeley/other/cs97). 
 
