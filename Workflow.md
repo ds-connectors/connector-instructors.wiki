@@ -3,7 +3,7 @@ There are many ways to use the JupyterHub infrastructure to teach your connector
 ## Past Connector Workflows
 * [Patty Frontera's workflow](https://github.com/data-8/geospatial-connector/blob/gh-pages/notes/new_notebook.md) on using notebooks on the cluster
 
-## The main course workflow
+## Data 8 workflow
 Here's a rough overview of the workflow that's used in Data 8 to create, distribute, and collect student notebooks. Feel free to add/remove steps as fit for your course.
 
 Click a link to jump to that section of this guide.
@@ -74,8 +74,8 @@ not `~/some_other_folder`.
 Fill in the notebook with your content.
 
 **Example notebooks:** For examples of notebooks, you can see
-the [table demos][demos] or find all raw notebooks for the textbook [here](https://github.com/data-8/textbook/tree/gh-pages/notebooks).The main class uses notebooks for lectures, labs, and
-projects. In addition,
+the [table demos][demos] or find all raw notebooks for the textbook [here](https://github.com/data-8/textbook/tree/gh-pages/notebooks). Data 8 uses notebooks for lectures, labs, and
+projects.
 
 **Adding datasets:** If you have datasets/other needed files to distribute or
 use in a notebook, you can upload them using the button as labeled below:
