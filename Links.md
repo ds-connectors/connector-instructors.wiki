@@ -10,6 +10,7 @@ This page is a consolidation of relevant links from this wiki and other sites.
 * Sample Notebooks
   * [Tables Demo](https://github.com/deculler/TableDemos)
   * [Data 8 textbook](https://github.com/data-8/textbook/tree/gh-pages/notebooks)
+* [Jupyter Notebook documentation](http://ipython.org/notebook.html)
 
 ## Connector and DSEP Information
 * [List of current connectors](http://data8.org/connector/)
