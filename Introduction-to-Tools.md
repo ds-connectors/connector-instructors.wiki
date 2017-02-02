@@ -1,4 +1,4 @@
-This page is intended to provide an introduction to the tools used by Data 8 and other connector courses. 
+This page is intended to provide an introduction to the tools that are available for use in connector courses.  
 
 ## What are Jupyter notebooks?
  
