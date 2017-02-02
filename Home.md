@@ -18,7 +18,7 @@ guide is for you.
 [ipython]: http://ipython.org/notebook.html
 [datascience]: https://github.com/data-8/datascience
 
-This guide may also become the home for other info for connector instructors, such as tips on working with your connector assistants (CAs).
+This guide may also become the home for other info for connector instructors, such as tips on working with your connector associates (CAs).
 
 # Code and Notebooks for Connector Courses
 In addition to the resources in this wiki, there is also a codebase that is meant to be useful for connector instructors. This currently includes three things:
