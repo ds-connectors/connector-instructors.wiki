@@ -6,7 +6,7 @@
 [Links](https://github.com/data-8/connector-instructors/wiki/Links)
 
 # Infrastructure
-[Introduction to Tools](https://github.com/data-8/connector-instructors/wiki/Introduction-to-Tools)
+[Introduction to Tools](https://github.com/data-8/connector-instructors/wiki/Introduction-to-Tools)     
 [Setting up a Course](https://github.com/data-8/connector-instructors/wiki/Setting-up-a-course)  
 [Course Software](https://github.com/data-8/connector-instructors/wiki/Software-Resources)  
 [Course Hardware](https://github.com/data-8/connector-instructors/wiki/Hardware-Resources)  
