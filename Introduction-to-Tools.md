@@ -12,8 +12,7 @@ The Jupyter notebooks mentioned above are used in conjunction with JupyterHub. T
  
 ## Do you need JupterHub to use notebooks?
  
-You don't need to use JupyterHub in order to use the Jupyter notebooks. Notebooks can be used and stored locally in your computer's filesystem. The benefit of this is that you don't need an internet connection in order to access the notebooks on your own computer, which is a requirement when using the datahub.berkeley.edu JupyterHub.
-
+You don't need to use JupyterHub in order to use the Jupyter notebooks. Notebooks can be used and stored locally in your computer's filesystem. This requires some extra installation and setup that we have not provided directions for on this site. You don't need an internet connection in order to use and access the notebooks on your own computer. You do need an internet connection in order to use the [datahub.berkeley.edu](http://datahub.berkeley.edu) JupyterHub.
  
 ## Why does JupyterHub exist?
  
