@@ -8,7 +8,7 @@
 
 # Who is this for?
 
-This guide is for connector instructors and course staff interested in creating course
+This guide is for connector associates (CAs) and interested connector instructors and course staff who want to create
 material that uses the same technology infrastructure as the Foundations (Data 8) course.
 
 Specifically, if you want to use [Jupyter notebooks][ipython] and
