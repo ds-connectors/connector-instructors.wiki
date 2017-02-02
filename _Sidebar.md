@@ -3,6 +3,7 @@
 [Home](https://github.com/data-8/connector-instructors/wiki)  
 [Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)  
 [Contacts/Support](https://github.com/data-8/connector-instructors/wiki/Contacts)  
+[Links](https://github.com/data-8/connector-instructors/wiki/Links)
 
 # Infrastructure
 [Setting up a Course](https://github.com/data-8/connector-instructors/wiki/Setting-up-a-course)  
