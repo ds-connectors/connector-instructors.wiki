@@ -43,5 +43,5 @@ the [table demos](https://github.com/deculler/TableDemos) or find all raw notebo
 
 **Q: Where is the home page for the Data Science education program?**
 
-> We're at [data.berkeley.edu/data-science-education-program] (http://data.berkeley.edu/data-science-education-program).
+> We're at [data.berkeley.edu/education] (http://data.berkeley.edu/education).
 
