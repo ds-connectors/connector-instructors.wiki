@@ -12,7 +12,7 @@ It is possible to create a link that will automatically pull new files into a st
 GitHub is one of several options for storing datasets. For other options see the [hardware page](https://github.com/data-8/connector-instructors/wiki/Hardware-Resources#storing-data-and-io).
 
 # Installing libraries and packages
-Each user will have several common packages for scientific computing installed by default. However, many connectors wish to packages specific to their class.
+Each user will have several [common packages for scientific computing installed by default](https://github.com/data-8/connector-instructors/wiki/Pre-Installed-Python-Libraries). However, many connectors wish to packages specific to their class.
 
 There are two main options to install packages on the cluster. Choose the one that is best suited for your needs:
 
