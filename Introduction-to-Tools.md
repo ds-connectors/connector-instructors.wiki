@@ -21,3 +21,7 @@ Working on JupyterHub ensures that all students and instructors are using the sa
 ## What are Git and GitHub?
 
 Git is a version control software that tracks changes in files and allows multiple users to work on the same files in parallel smoothly. Git is often used in conjunction with GitHub, which is a website where files can be stored. GitHub’s web interface displays the information that Git tracks, such as which users are working on a file and what changes have been made to the file. 
+
+## What is the `datascience` package?
+
+The `datascience` Python package was written for use in Berkeley’s Data Science courses and contains useful functionality for investigating and graphically displaying data. There is [detailed documentation](http://data8.org/datascience/) available on Tables, Maps, and other components of the `datascience` package. Students use this package extensively in Data 8 coursework. 
