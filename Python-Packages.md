@@ -1,4 +1,16 @@
-The following Python libraries have been pre-installed on JupyterHub and are available to all users. 
+Each JupyterHub user has several common Python libraries installed by default on their [datahub](http://datahub.berkeley.edu) account. A list of these libraries can be found [below](#pre-installed). However, many connectors may wish to use packages specific to their class. There are two main options for installing new packages on JupyterHub.  
+
+## Installing New Packages
+
+1. To install a new package directly onto JupyterHub so that it's available by default, post on [Piazza](https://piazza.com/berkeley/other/cs97). Upload or link a small notebook in your Piazza post that uses this package. We'll try to integrate any additional libraries that your notebook specifies. The earlier you can send the request, the better. Students must stop and restart their server to see these changes.  
+
+2. You can also install packages directly to JupyterHub for the duration of each user session. This installation must be done in each notebook where you want to use the package. You don't need to contact DSEP staff for this method. Check out the `connectortools` module [source code](https://github.com/data-8/connector-instructors/blob/gh-pages/connectortools/utils.py) and [example notebook](https://github.com/data-8/connector-instructors/blob/gh-pages/examples/setup_packages.ipynb) for a function called `install_package` that makes the installation straightforward.
+   
+   This `install_package` function runs a `pip` command to do the installation. The [example notebook](https://github.com/data-8/connector-instructors/blob/gh-pages/connectortools/utils.py) also shows how to use `pip` directly. If you get permissions errors when using `pip`, it's usually because you're trying to write to the base cluster directory, not your user directory. Students should restart their kernel after `install_package` or `pip` are used for installation.
+
+## Pre-installed Packages<a name="pre-installed"></a>
+
+The following Python packages have been pre-installed on JupyterHub and are available to all users. 
 
 * alabaster (version 0.7.9)
 * alembic (version 0.8.10)
