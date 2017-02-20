@@ -1,6 +1,6 @@
 ## JupyterHub
 
-Anyone with a berkeley.edu email address has access to the JupyterHub at [datahub.berkeley.edu](datahub.berkeley.edu). If anyone (instructors, CAs, students) is having trouble logging in, please make sure that the correct URL and a berkeley.edu email are being used for login. Please post on [Piazza](https://piazza.com/berkeley/other/cs97/home) if you are unable to solve JupyterHub access issues. 
+Anyone with a berkeley.edu email address has access to the JupyterHub at [datahub.berkeley.edu](http://datahub.berkeley.edu). If anyone (instructors, CAs, students) is having trouble logging in, please make sure that the correct URL and a berkeley.edu email are being used for login. Please post on [Piazza](https://piazza.com/berkeley/other/cs97/home) if you are unable to solve JupyterHub access issues. 
 
 ## GitHub
 
