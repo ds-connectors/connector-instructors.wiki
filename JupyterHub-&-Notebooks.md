@@ -1,5 +1,5 @@
-[Introduction](#introduction)
-[Getting Access](#getting-access)
+* [Introduction](#introduction)  
+* [Getting Access](#getting-access)
 
 ## Introduction<a name="introduction"></a>
 **1. What are Jupyter notebooks?**  
