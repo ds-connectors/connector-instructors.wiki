@@ -16,7 +16,7 @@
    * [Getting Access](https://github.com/data-8/connector-instructors/wiki/bCourses#getting-access)
 
 **Workflow**
-* [Installing Python Packages]
+* [Installing Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)
 * [Creating Notebooks]
 * [Storing Notebooks]
 * [Using Large Datasets]
