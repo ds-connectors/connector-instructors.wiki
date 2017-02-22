@@ -1,6 +1,6 @@
 **Tools**
 * [Jupyter Notebooks](https://github.com/data-8/connector-instructors/wiki/Jupyter-Notebooks)
-   * [About](https://github.com/data-8/connector-instructors/wiki/Jupyter-Notebooks#about)
+   * [Introduction](https://github.com/data-8/connector-instructors/wiki/Jupyter-Notebooks#introduction)
 * [JupyterHub](https://github.com/data-8/connector-instructors/wiki/JupyterHub)
    * [Introduction](https://github.com/data-8/connector-instructors/wiki/JupyterHub#introduction)  
    * [Getting Access](https://github.com/data-8/connector-instructors/wiki/JupyterHub#getting-access)
@@ -9,7 +9,7 @@
    * [CPU Restrictions](https://github.com/data-8/connector-instructors/wiki/JupyterHub#cpu)
    * [Memory Restrictions](https://github.com/data-8/connector-instructors/wiki/JupyterHub#memory)
 * [Git and GitHub](https://github.com/data-8/connector-instructors/wiki/Git-and-GitHub)
-   * [About](https://github.com/data-8/connector-instructors/wiki/Git-and-GitHub#about)  
+   * [Introduction](https://github.com/data-8/connector-instructors/wiki/Git-and-GitHub#introduction)  
    * [Getting Access](https://github.com/data-8/connector-instructors/wiki/Git-and-GitHub#getting-access)
 * [bcourses](https://github.com/data-8/connector-instructors/wiki/bCourses)
    * [Getting Access](https://github.com/data-8/connector-instructors/wiki/bCourses#getting-access)
