@@ -42,5 +42,5 @@ Currently there is 2GB for each student's session (though this may be different 
 What if I run out of memory?
 
 * **If you run out of memory, the python kernel will automatically restart.** This can be frustrating for students because they don't get any kind of message that tells them memory is the problem. It's a good idea to let them know ahead of time.
-* If restarting the kernel and re-running the code doesn't help, then usually there is another notebook open from a previous session. **Go to the "running notebooks" page, and close anything you're not using right now.**
-* If all other notebooks are closed and you're *still* running out of memory, then **log out and log back in** to your jupyterhub account. This will close your session and then start a new one. There have been reports of stray memory being taken up by python even though processes have finished running.
+* If restarting the kernel and re-running the code doesn't help, then usually there is another notebook open from a previous session. Go to the "running notebooks" page, and close anything you're not using right now.
+* If all other notebooks are closed and you're *still* running out of memory, then log out and log back in to your JupyterHub account. This will close your session and then start a new one. There have been reports of stray memory being taken up by Python even though processes have finished running.
