@@ -1,3 +1,5 @@
+## Tools 
+
 * [Jupyter Notebooks](https://github.com/data-8/connector-instructors/wiki/Jupyter-Notebooks)
    * [About](https://github.com/data-8/connector-instructors/wiki/Jupyter-Notebooks#about)
 * [JupyterHub](https://github.com/data-8/connector-instructors/wiki/JupyterHub)
@@ -13,3 +15,8 @@
 * [bcourses](https://github.com/data-8/connector-instructors/wiki/bCourses)
    * [Getting Access](https://github.com/data-8/connector-instructors/wiki/bCourses#getting-access)
 
+## Workflow
+
+## Help
+
+* [Links](https://github.com/data-8/connector-instructors/wiki/Links)
