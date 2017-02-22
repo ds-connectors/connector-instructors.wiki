@@ -16,6 +16,12 @@
    * [Getting Access](https://github.com/data-8/connector-instructors/wiki/bCourses#getting-access)
 
 **Workflow**
+* [Installing Python Packages]
+* [Creating Notebooks]
+* [Storing Notebooks]
+* [Using Large Datasets]
+* [Publishing Notebooks]
+* [Grading Notebooks]
 
 **Help**
 * [Links](https://github.com/data-8/connector-instructors/wiki/Links)
