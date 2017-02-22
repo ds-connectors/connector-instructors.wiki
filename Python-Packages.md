@@ -24,7 +24,7 @@ The following Python packages have been pre-installed on JupyterHub and are avai
 * coveralls (version 0.5)
 * cycler (version 0.10.0)
 * cython (version 0.23.5)
-* datascience (version 0.9.1)
+* datascience (version 0.9.4)
 * decorator (version 4.0.10)
 * dill (version 0.2.5)
 * docopt (version 0.6.2)
