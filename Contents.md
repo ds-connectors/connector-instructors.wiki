@@ -23,5 +23,8 @@
 * [Publishing Notebooks]
 * [Grading Notebooks]
 
-**Help**
+**Tips and Help**
+* [Pedagogy](https://github.com/data-8/connector-instructors/wiki/Teaching-Tips)
+* [Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)
 * [Links](https://github.com/data-8/connector-instructors/wiki/Links)
+* [Cotacts](https://github.com/data-8/connector-instructors/wiki/Contacts)
