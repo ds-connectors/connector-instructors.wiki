@@ -17,7 +17,12 @@
 
 **Workflow**
 * [Installing Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)
+   * [Installing New Packages](https://github.com/data-8/connector-instructors/wiki/JupyterHub#new)
+   * [Pre-installed Packages](https://github.com/data-8/connector-instructors/wiki/JupyterHub#pre-installed)
 * [Creating Notebooks](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)
+   * [Create a Blank Notebook](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks#blank)
+   * [Add a New Cell](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks#new-cell)
+   * [Run Code](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks#run-code)
 * [Storing Notebooks]
 * [Using Large Datasets]
 * [Publishing Notebooks]
