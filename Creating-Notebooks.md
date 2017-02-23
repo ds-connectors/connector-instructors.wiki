@@ -42,6 +42,6 @@ Code that has been run in one cell is accessible by another cell.  If any change
 
 ![multiple-cells](https://cloud.githubusercontent.com/assets/8205702/23251192/394dfd9c-f961-11e6-8bef-d1aa93c18dec.png)
 
-## Develop Locally<a name="local></a>
+## Develop Locally<a name="local"></a> 
 
-The above steps can also be done using a local installation of Jupyter Notebooks instead of the [datahub.berkeley.edu](http://datahub.berkeley.edu) infrastructure. If you choose to development assignments locally, we highly recommend that you upload and *test the assignments on [datahub.berkeley.edu](http://datahub.berkeley.edu)* as the local and cloud environments may be different. 
+The above steps can also be done using a local installation of Jupyter Notebooks instead of the [datahub.berkeley.edu](http://datahub.berkeley.edu) infrastructure. If you choose to development assignments locally, we highly recommend that you upload and **test the assignments on [datahub.berkeley.edu](http://datahub.berkeley.edu)** as the local and cloud environments may be different. 
