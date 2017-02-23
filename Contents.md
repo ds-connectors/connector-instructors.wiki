@@ -17,7 +17,7 @@
 
 **Workflow**
 * [Installing Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)
-* [Creating Notebooks]
+* [Creating Notebooks](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)
 * [Storing Notebooks]
 * [Using Large Datasets]
 * [Publishing Notebooks]
