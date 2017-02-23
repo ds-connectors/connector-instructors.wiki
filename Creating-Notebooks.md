@@ -3,6 +3,7 @@
 * [Run Code](#run-code)
 
 ## Create a Blank Notebook<a name="blank"></a>
+
 Go to datahub.berkeley.edu. Click on the green "Start My Server" button.
 
 ![server](https://cloud.githubusercontent.com/assets/8205702/23236423/0ae83eb6-f90e-11e6-9c17-8d4f0eff9408.png)
@@ -13,6 +14,7 @@ Click on the "New" dropdown on the right side of the page. Select the option for
 You will see a blank notebook to which you can now add text and code. The notebook consists of sections called cells. There are different types of cells that can be used. Code is part of the "code" cell type and text is part of the "markdown" cell types.
 
 ## Add a New Cell<a name="new-cell"</a>
+
 You can add a new cell using eiher the "+" button on the left side or the "Insert" button on the toolbar.
 
 ![new-cell](https://cloud.githubusercontent.com/assets/8205702/23236603/a1ff8b9c-f90e-11e6-947e-a99c33d9bbe4.png)
