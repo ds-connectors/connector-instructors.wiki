@@ -1,10 +1,11 @@
 * [Create a Blank Notebook](#blank)
 * [Add a New Cell](#new-cell)
 * [Run Code](#run-code)
+* [Develop Locally](#local)
 
 ## Create a Blank Notebook<a name="blank"></a>
 
-Go to datahub.berkeley.edu. Click on the green "Start My Server" button.
+This section describes how to create a notebook on the JupyterHub infrastructure. Go to [datahub.berkeley.edu](http://datahub.berkeley.edu). Click on the green "Start My Server" button.
 
 ![server](https://cloud.githubusercontent.com/assets/8205702/23236423/0ae83eb6-f90e-11e6-9c17-8d4f0eff9408.png)
 
@@ -40,3 +41,7 @@ You can run code by either typing Shift-Enter from the cell or clicking the play
 Code that has been run in one cell is accessible by another cell.  If any changes are made to a cell, you must rerun all cells that you want affected by the change.
 
 ![multiple-cells](https://cloud.githubusercontent.com/assets/8205702/23251192/394dfd9c-f961-11e6-8bef-d1aa93c18dec.png)
+
+## Develop Locally<a name="local></a>
+
+The above steps can also be done using a local installation of Jupyter Notebooks instead of the [datahub.berkeley.edu](http://datahub.berkeley.edu) infrastructure. If you choose to development assignments locally, we highly recommend that you upload and *test the assignments on [datahub.berkeley.edu](http://datahub.berkeley.edu)* as the local and cloud environments may be different. 
