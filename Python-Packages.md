@@ -1,6 +1,9 @@
-Each JupyterHub user has several common Python libraries installed by default on their [datahub](http://datahub.berkeley.edu) account. A list of these libraries can be found [below](#pre-installed). However, many connectors may wish to use packages specific to their class. There are two main options for installing new packages on JupyterHub.  
+* [Installing New Packages](#new)
+* [Pre-installed Packages](#pre-installed)
 
-## Installing New Packages
+## Installing New Packages<a name="new"></a>
+
+Each JupyterHub user has several common Python libraries installed by default on their [datahub](http://datahub.berkeley.edu) account. A list of these libraries can be found [below](#pre-installed). However, many connectors may wish to use packages specific to their class. There are two main options for installing new packages on JupyterHub.  
 
 1. To install a new package directly onto JupyterHub so that it's available by default, post on [Piazza](https://piazza.com/berkeley/other/cs97). Upload or link a small notebook in your Piazza post that uses this package. We'll try to integrate any additional libraries that your notebook specifies. The earlier you can send the request, the better. Students must stop and restart their server to see these changes.  
 
