@@ -1,8 +1,6 @@
-* [Using the Web Interface](#web)
-* [Web Interface Resources](#web-resources)
-* [Using the Command Line](#command-line)
-* [Command Line Resources](#command-line-resources)
-* [Desktop GUI Resources](#gui-resources)
+* [Web Interface](#web)
+* [Command Line](#command-line)
+* [Additional Resources](#gui-resources)
 
 ## <a name="web"></a>Using the Web Interface
 
@@ -22,11 +20,6 @@ Once you've gone through the above steps, you can save your changes. A set of ch
 
 ![commit](https://cloud.githubusercontent.com/assets/8205702/23319717/9f1fb81e-fa8c-11e6-86ae-074f2c11e9f5.png)
 
-## <a name="web-resources"></a>Web Interface Resources
-
-* [Managing Files](https://help.github.com/categories/managing-files-in-a-repository/) - contains information under the "Managing Files on GitHub" section on how to perform many basic file operations using the GitHub web interface. 
-* [Hello World Exercise](https://guides.github.com/activities/hello-world/) - a short exercise that walks you through additional GitHub features such as branches and pull requests.  
-
 ## <a name="command-line"></a>Using the Command Line
 
 GitHub can also be used via the command line. You can store your connector's Git repository locally and use a local terminal application to access the command line. You can also store the repository on [datahub.berkeley.edu](http://datahub.berkeley.edu) and use the terminal that is present on the JupyterHub site. You can access the terminal on JupyterHub by clicking on the `New` dropdown, and then clicking on `Terminal`.
@@ -37,10 +30,16 @@ You will then see a terminal page in the browser.
 
 ![terminal-page](https://cloud.githubusercontent.com/assets/8205702/23321085/a981a654-fa92-11e6-98e2-f64bf92600bc.png)
 
-## <a name="command-line-resources"></a>Command Line Resources
+## <a name="resources"></a>Additional Resources
+
+**Web Interface**
+
+* [Managing Files](https://help.github.com/categories/managing-files-in-a-repository/) - contains information under the "Managing Files on GitHub" section on how to perform many basic file operations using the GitHub web interface. 
+* [Hello World Exercise](https://guides.github.com/activities/hello-world/) - a short exercise that walks you through additional GitHub features such as branches and pull requests.  
+
+**Command Line**
 
 * [Atlassian Tutorials](https://www.atlassian.com/git/tutorials) - tutorials for different levels of Git Users.
 
-## <a name="gui-resources"></a>Desktop GUI Resources
-
+**Desktop GUI**
 * [Desktop GUI site](https://desktop.github.com/) - information on using a GitHub desktop GUI. 
