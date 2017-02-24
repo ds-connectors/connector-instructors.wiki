@@ -1,8 +1,10 @@
-* [Web Interface](#web)
-* [Command Line](#command-line)
+* [Using the Web Interface](#web)
+* [Web Interface Resources](#web-resources)
+* [Using the Command Line](#command-line)
+* [Command Line Resources](#command-line-resources)
 * [Desktop GUI Resources](#gui-resources)
 
-## <a name="web"></a>Web Interface
+## <a name="web"></a>Using the Web Interface
 
 You can perform many actions such as uploads and downloads directly through GitHub's web interface directly, without having to use the command line interface. Here are some directions on how to upload assignments to GitHub. If you did your development on JupyterHub, [download the notebook]() onto your computer. Then, go to your connector's GitHub repository and click `Upload Files` on the right side. 
 
@@ -20,18 +22,24 @@ Once you've gone through the above steps, you can save your changes. A set of ch
 
 ![commit](https://cloud.githubusercontent.com/assets/8205702/23319717/9f1fb81e-fa8c-11e6-86ae-074f2c11e9f5.png)
 
-## <a name="web"></a>Web Interface Resources
+## <a name="web-resources"></a>Web Interface Resources
 
 * [Managing Files](https://help.github.com/categories/managing-files-in-a-repository/) - contains information under the "Managing Files on GitHub" section on how to perform many basic file operations using the GitHub web interface. 
 * [Hello World Exercise](https://guides.github.com/activities/hello-world/) - a short exercise that walks you through additional GitHub features such as branches and pull requests.  
 
-## <a name="command-line"></a>Command Line
+## <a name="command-line"></a>Using the Command Line
 
-GitHub can also be used via the command line. You can store your connector's Git repository locally and use a local Terminal application to access the command line. You can also store the repository on [datahub.berkeley.edu](http://datahub.berkeley.edu) and use the Terminal that is present on the JupyterHub site. You can access the terminal on JupyterHub by clicking on the `New` dropdown, and then clicking on `Terminal`.
+GitHub can also be used via the command line. You can store your connector's Git repository locally and use a local terminal application to access the command line. You can also store the repository on [datahub.berkeley.edu](http://datahub.berkeley.edu) and use the terminal that is present on the JupyterHub site. You can access the terminal on JupyterHub by clicking on the `New` dropdown, and then clicking on `Terminal`.
 
 ![terminal](https://cloud.githubusercontent.com/assets/8205702/23319236/9ca1a018-fa8a-11e6-8c3d-e5d084317ccc.png)
 
-## <a name="command-line"></a>Command Line
+You will then see a terminal page in the browser. 
+
+![terminal-page](https://cloud.githubusercontent.com/assets/8205702/23321085/a981a654-fa92-11e6-98e2-f64bf92600bc.png)
+
+## <a name="command-line-resources"></a>Command Line Resources
+
+* [Atlassian Tutorials] - tutorials for different levels of Git Users.
 
 ## <a name="gui-resources"></a>Desktop GUI Resources
 
