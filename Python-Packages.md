@@ -1,7 +1,7 @@
 * [Installing New Packages](#new)
 * [Pre-installed Packages](#pre-installed)
 
-## Installing New Packages<a name="new"></a>
+## <a name="new"></a>Installing New Packages
 
 Each JupyterHub user has several common Python libraries installed by default on their [datahub](http://datahub.berkeley.edu) account. A list of these libraries can be found [below](#pre-installed). However, many connectors may wish to use packages specific to their class. There are two main options for installing new packages on JupyterHub.  
 
@@ -11,7 +11,7 @@ Each JupyterHub user has several common Python libraries installed by default on
    
    This `install_package` function runs a `pip` command to do the installation. The [example notebook](https://github.com/data-8/connector-instructors/blob/gh-pages/connectortools/utils.py) also shows how to use `pip` directly. If you get permissions errors when using `pip`, it's usually because you're trying to write to the base cluster directory, not your user directory. Students should restart their kernel after `install_package` or `pip` are used for installation.
 
-## Pre-installed Packages<a name="pre-installed"></a>
+## <a name="pre-installed"></a>Pre-installed Packages
 
 The following Python packages have been pre-installed on JupyterHub and are available to all users. 
 
