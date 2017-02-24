@@ -3,7 +3,7 @@
 * [Run Code](#run-code)
 * [Download Notebooks](#download)
 * [Develop Locally](#local)
-* [Markdown Resources](#markdown)
+* [Additional Resources](#resources)
 
 ## <a name="blank"></a>Create a Blank Notebook
 
@@ -54,6 +54,6 @@ Click on “File” in the toolbar, then “Download as”, then select ‘Noteb
 
 The above steps can also be done using a local installation of Jupyter Notebooks instead of the [datahub.berkeley.edu](http://datahub.berkeley.edu) infrastructure. If you choose to development assignments locally, we highly recommend that you upload and **test the assignments on [datahub.berkeley.edu](http://datahub.berkeley.edu)** as the local and cloud environments may be different. 
 
-## <a name="markdown"></a>Markdown Resources
+## <a name="resources"></a>Additional Resources
 
 * [Markdown basics notebook](http://datahub.berkeley.edu/user-redirect/interact?repo=connector-instructors&path=examples/external_notebooks/markdown_basics.ipynb) - Double clicking on each cell allows you to see how a variety different content is formatted in Jupyter Notebooks.
