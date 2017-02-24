@@ -1,10 +1,13 @@
-* [Web Interface]
-* [Command Line]
-* [GUI]
+* [Web Interface](#web)
+* [Command Line](#command-line)
+* [Desktop GUI](#gui)
 
-## Web Interface
+## <a name="web"></a>Web Interface
 
-## Command Line
+You can upload, download, and delete files directly through GitHub's web interface. 
 
-## GUI
+## <a name="command-line"></a>Command Line
 
+## <a name="gui"></a>Desktop GUI
+
+Please see [this page](https://desktop.github.com/) for more information on using a GitHub desktop GUI. 
