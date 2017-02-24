@@ -30,6 +30,11 @@
    * [Command Line Resources](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#command-line-resources)
    * [Desktop GUI Resources](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#gui-resources)
 * [Storing Datasets](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets)
+   * [GitHub](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets#github)
+   * [Outside Hosts](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets#outside)
+   * [Shared Copy on JupyterHub](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets#jupyterhub)
+   * [Direct Upload](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets#upload)
+   * [Large Datasets](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets#large)
 * [Publishing Notebooks](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)
 * [Grading Notebooks]
 * [Sample Workflows](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)
