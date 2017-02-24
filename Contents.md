@@ -24,6 +24,11 @@
    * [Add a New Cell](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks#new-cell)
    * [Run Code](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks#run-code)
 * [Using Git and GitHub](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub)
+   * [Using the Web Interface](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#web)
+   * [Web Interface Resources](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#web-resources)
+   * [Using the Command Line](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#command-line)
+   * [Command Line Resources](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#command-line-resources)
+   * [Desktop GUI Resources](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#gui-resources)
 * [Using Large Datasets]
 * [Publishing Notebooks]
 * [Grading Notebooks]
