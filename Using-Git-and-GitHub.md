@@ -39,7 +39,7 @@ You will then see a terminal page in the browser.
 
 ## <a name="command-line-resources"></a>Command Line Resources
 
-* [Atlassian Tutorials] - tutorials for different levels of Git Users.
+* [Atlassian Tutorials](https://www.atlassian.com/git/tutorials) - tutorials for different levels of Git Users.
 
 ## <a name="gui-resources"></a>Desktop GUI Resources
 
