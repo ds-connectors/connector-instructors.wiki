@@ -29,7 +29,7 @@
    * [Using the Command Line](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#command-line)
    * [Command Line Resources](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#command-line-resources)
    * [Desktop GUI Resources](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#gui-resources)
-* [Using Large Datasets](https://github.com/data-8/connector-instructors/wiki/Using-Large-Datasets)
+* [Storing Datasets](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets)
 * [Publishing Notebooks](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)
 * [Grading Notebooks]
 * [Sample Workflows](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)
