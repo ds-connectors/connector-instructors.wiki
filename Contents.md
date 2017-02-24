@@ -38,7 +38,7 @@
    * [Direct Upload](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets#upload)
    * [Large Datasets](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets#large)
 * [Publishing Notebooks](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)
-* [Grading Notebooks]
+* [Submitting Notebooks](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)
 * [Sample Workflows](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)
 
 **Tips and Help**
