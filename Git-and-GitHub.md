@@ -1,7 +1,7 @@
 * [Introduction](#introduction)  
 * [Getting Access](#getting-access)
 
-## Introduction<a name="introduction"></a>
+## <a name="introduction"></a>Introduction
 
 *  <a name="what"></a>**What are Git and GitHub?**
 
