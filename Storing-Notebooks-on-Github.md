@@ -6,8 +6,8 @@
    
    Once you have developed a Jupyter Notebook, it can be stored on your connector's GitHub repository on the [Data 8 GitHub organization](https://github.com/data-8). To learn more about about GitHub or request access, see [this page](https://github.com/data-8/connector-instructors/wiki/Git-and-GitHub). 
 
-* **What are different ways to use GitHub?**<a name="dif-ways"></a>
-
+<a name="dif-ways"></a>
+* **What are different ways to use GitHub?**
   To store assignments on GitHub, you can use the GitHub web interface, a command line interface, or a desktop GUI (graphical user interface). Below are instructions 
 
 * **Why should I store materials on GitHub?**
