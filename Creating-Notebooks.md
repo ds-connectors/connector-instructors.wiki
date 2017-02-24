@@ -1,6 +1,7 @@
 * [Create a Blank Notebook](#blank)
 * [Add a New Cell](#new-cell)
 * [Run Code](#run-code)
+* [Download Notebooks](#download)
 * [Develop Locally](#local)
 * [Markdown Resources](#markdown)
 
@@ -42,6 +43,12 @@ You can run code by either typing Shift-Enter from the cell or clicking the play
 Code that has been run in one cell is accessible by another cell.  If any changes are made to a cell, you must rerun all cells that you want affected by the change.
 
 ![multiple-cells](https://cloud.githubusercontent.com/assets/8205702/23251192/394dfd9c-f961-11e6-8bef-d1aa93c18dec.png)
+
+## Download Notebooks<a name="download"></a>
+
+Click on “File” in the toolbar, then “Download as”, then select ‘Notebook (.ipynb).” This will download the notebook to your computer in the standard Jupyter notebook format. You can also download notebooks in alternate formats, seen below.
+
+![download](https://cloud.githubusercontent.com/assets/8205702/23284842/8995ced4-f9e2-11e6-809e-2b46bd7833da.png)
 
 ## Develop Locally<a name="local"></a> 
 
