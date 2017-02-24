@@ -18,6 +18,7 @@
    * [Getting Access](https://github.com/data-8/connector-instructors/wiki/bCourses#getting-access)
 
 **Workflow**
+* [Sample Workflows](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)
 * [Installing Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)
    * [Installing New Packages](https://github.com/data-8/connector-instructors/wiki/JupyterHub#new)
    * [Pre-installed Packages](https://github.com/data-8/connector-instructors/wiki/JupyterHub#pre-installed)
@@ -39,7 +40,6 @@
    * [Large Datasets](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets#large)
 * [Publishing Notebooks](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)
 * [Submitting Notebooks](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)
-* [Sample Workflows](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)
 
 **Tips and Help**
 * [Pedagogy](https://github.com/data-8/connector-instructors/wiki/Teaching-Tips)
