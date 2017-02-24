@@ -23,7 +23,7 @@
    * [Create a Blank Notebook](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks#blank)
    * [Add a New Cell](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks#new-cell)
    * [Run Code](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks#run-code)
-* [Using Git and GitHub](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub)
+* [Storing Notebooks on GitHub](https://github.com/data-8/connector-instructors/wiki/Storing-Notebooks-on-GitHub)
    * [Using the Web Interface](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#web)
    * [Web Interface Resources](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#web-resources)
    * [Using the Command Line](https://github.com/data-8/connector-instructors/wiki/Using-Git-and-GitHub#command-line)
