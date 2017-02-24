@@ -2,6 +2,7 @@
 * [Add a New Cell](#new-cell)
 * [Run Code](#run-code)
 * [Develop Locally](#local)
+* [Markdown Resources](#markdown)
 
 ## Create a Blank Notebook<a name="blank"></a>
 
