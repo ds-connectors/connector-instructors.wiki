@@ -44,4 +44,4 @@
 * [Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)
 * [Terms and Abbreviations](https://github.com/data-8/connector-instructors/wiki/Terms-and-Abbreviations)
 * [Links](https://github.com/data-8/connector-instructors/wiki/Links)
-* [Cotacts](https://github.com/data-8/connector-instructors/wiki/Contacts)
+* [Contacts](https://github.com/data-8/connector-instructors/wiki/Contacts)
