@@ -1,4 +1,4 @@
-* [Introduction](#introduction)
+* [Introduction](#dif-ways)
 
 ## Introduction
 
