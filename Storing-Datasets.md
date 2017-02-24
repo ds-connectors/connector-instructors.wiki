@@ -10,7 +10,7 @@ Datasets and the corresponding Jupyter Notebook can be stored in a folder on Git
 
 ## <a name="outside"></a>Outside Hosts
 
-You can store the data on an online host such as Box, Google Drive, or even GitHub. You can then include a cell with this [`download_dataset`](https://github.com/data-8/connector-instructors/blob/gh-pages/connectortools/utils.py) function or have students read the data directly via URL. The [`read_table`](http://data8.org/datascience/_autosummary/datascience.tables.Table.read_table.html#datascience.tables.Table.read_table) function for the [Table]() data structure supports URLs. 
+You can store the data on an online host such as Box, Google Drive, or even GitHub. You can then include a cell with this [`download_dataset` function](https://github.com/data-8/connector-instructors/blob/gh-pages/connectortools/utils.py) or have students read the data directly via URL. The [`read_table` function](http://data8.org/datascience/_autosummary/datascience.tables.Table.read_table.html#datascience.tables.Table.read_table) for the [Table](http://data8.org/datascience/tables.html) data structure supports URLs. 
 
 ## <a name="jupyterhub"></a>Shared Copy on JupyterHub
 
