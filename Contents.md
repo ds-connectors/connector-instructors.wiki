@@ -13,6 +13,7 @@
    * [Getting Access](https://github.com/data-8/connector-instructors/wiki/Git-and-GitHub#getting-access)
 * [Interact Links](https://github.com/data-8/connector-instructors/wiki/Interact-Links)
 * [`datascience` Package](https://github.com/data-8/connector-instructors/wiki/datascience-Package)
+* [`connectortools` Module](https://github.com/data-8/connector-instructors/wiki/connectortools-Module)
 * [bcourses](https://github.com/data-8/connector-instructors/wiki/bCourses)
    * [Getting Access](https://github.com/data-8/connector-instructors/wiki/bCourses#getting-access)
 
