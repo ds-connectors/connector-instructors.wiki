@@ -5,7 +5,7 @@
 * [Develop Locally](#local)
 * [Markdown Resources](#markdown)
 
-## Create a Blank Notebook<a name="blank"></a>
+## <a name="blank"></a>Create a Blank Notebook
 
 This section describes how to create a notebook on the JupyterHub infrastructure. Go to [datahub.berkeley.edu](http://datahub.berkeley.edu). Click on the green "Start My Server" button.
 
@@ -16,7 +16,7 @@ Click on the "New" dropdown on the right side of the page. Select the option for
 ![new](https://cloud.githubusercontent.com/assets/8205702/23236478/4418c61a-f90e-11e6-8b2a-42c3ab52f423.png)
 You will see a blank notebook to which you can now add text and code. The notebook consists of sections called cells. There are different types of cells that can be used. Code is part of the "code" cell type and text is part of the "markdown" cell types.
 
-## Add a New Cell<a name="new-cell"</a>
+## <a name="new-cell"</a>Add a New Cell
 
 You can add a new cell using eiher the "+" button on the left side or the "Insert" button on the toolbar.
 
@@ -44,16 +44,16 @@ Code that has been run in one cell is accessible by another cell.  If any change
 
 ![multiple-cells](https://cloud.githubusercontent.com/assets/8205702/23251192/394dfd9c-f961-11e6-8bef-d1aa93c18dec.png)
 
-## Download Notebooks<a name="download"></a>
+## <a name="download"></a>Download Notebooks
 
 Click on “File” in the toolbar, then “Download as”, then select ‘Notebook (.ipynb).” This will download the notebook to your computer in the standard Jupyter notebook format. You can also download notebooks in alternate formats, seen below.
 
 ![download](https://cloud.githubusercontent.com/assets/8205702/23284842/8995ced4-f9e2-11e6-809e-2b46bd7833da.png)
 
-## Develop Locally<a name="local"></a> 
+## <a name="local"></a> Develop Locally
 
 The above steps can also be done using a local installation of Jupyter Notebooks instead of the [datahub.berkeley.edu](http://datahub.berkeley.edu) infrastructure. If you choose to development assignments locally, we highly recommend that you upload and **test the assignments on [datahub.berkeley.edu](http://datahub.berkeley.edu)** as the local and cloud environments may be different. 
 
-## Markdown Resources<a name="markdown"></a>
+## <a name="markdown"></a>Markdown Resources
 
 * [Markdown basics notebook](http://datahub.berkeley.edu/user-redirect/interact?repo=connector-instructors&path=examples/external_notebooks/markdown_basics.ipynb) - Double clicking on each cell allows you to see how a variety different content is formatted in Jupyter Notebooks.
