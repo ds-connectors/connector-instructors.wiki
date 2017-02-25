@@ -4,7 +4,7 @@
 
 ## <a name="tools"></a>Tools
 
-The `connectortools` module contains many useful tools that can be used to teach connector courses. Some things you can use the module for:
+The `connectortools` module contains many useful tools that can be used to teach connector courses. The module has been pre-installed on JupyterHub, you can use an `import connectortools` statement to use it on JupyterHub. Some things you can use the module for:
 
 * Generating different versions of a notebook (student, answer key, etc.).
 * Downloading files via `download_file()`.
