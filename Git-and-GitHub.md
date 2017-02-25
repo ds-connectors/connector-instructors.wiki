@@ -15,7 +15,7 @@
 
   To store assignments on GitHub, you can use the GitHub web interface, a command line interface, or a desktop GUI (graphical user interface). You can learn more about how to use GitHub [here](https://github.com/data-8/connector-instructors/wiki/Using-GitHub).
 
-* <a name="public"></a>**Is my GitHub repository public?**
+* <a name="public"></a>**Is my GitHub repository private?**
   
   No. Don't store answer keys and other private materials on the GitHub repo.
 
