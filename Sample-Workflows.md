@@ -22,4 +22,4 @@ Coming soon!
 
 ## <a name="patty"></a>Patty Frontera's Workflow
 
-Patty Frontera, a connector instructor, has written up [this document](https://github.com/data-8/geospatial-connector/blob/gh-pages/notes/new_notebook.md) on her workflow process.
+Patty Frontera, a connector instructor, has written up [this document](https://github.com/data-8/geospatial-connector/blob/gh-pages/notes/new_notebook.md) on her workflow.
