@@ -6,9 +6,9 @@
 
 The `connectortools` module contains many useful tools that can be used to teach connector courses. Some things you can use the module for:
 
-* Generating different versions of a notebook (student, answer key, etc.)
-* Downloading files via `download_file`
-* Package installations via `install_package`
+* Generating different versions of a notebook (student, answer key, etc.).
+* Downloading files via `download_file()`.
+* Package installations via `install_package()`.
 
 ## <a name="code"></a>Code
 
