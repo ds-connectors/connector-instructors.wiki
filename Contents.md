@@ -45,5 +45,6 @@
 * [Pedagogy](https://github.com/data-8/connector-instructors/wiki/Teaching-Tips)
 * [Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)
 * [Terms and Abbreviations](https://github.com/data-8/connector-instructors/wiki/Terms-and-Abbreviations)
+* [Data 8 Weekly Summary](https://github.com/data-8/connector-instructors/wiki/Data-8-Weekly-Summary)
 * [Links](https://github.com/data-8/connector-instructors/wiki/Links)
 * [Contacts](https://github.com/data-8/connector-instructors/wiki/Contacts)
