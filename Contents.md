@@ -14,6 +14,9 @@
 * [Interact Links](https://github.com/data-8/connector-instructors/wiki/Interact-Links)
 * [`datascience` Package](https://github.com/data-8/connector-instructors/wiki/datascience-Package)
 * [`connectortools` Module](https://github.com/data-8/connector-instructors/wiki/connectortools-Module)
+   * [Tools](https://github.com/data-8/connector-instructors/wiki/connectortools-Module#tools)
+   * [Code](https://github.com/data-8/connector-instructors/wiki/connectortools-Module#code)
+   * [Examples](https://github.com/data-8/connector-instructors/wiki/connectortools-Module#examples)
 * [bcourses](https://github.com/data-8/connector-instructors/wiki/bCourses)
    * [Getting Access](https://github.com/data-8/connector-instructors/wiki/bCourses#getting-access)
 
