@@ -3,11 +3,13 @@
 
 ## <a name="introduction"></a>Introduction
 
-* What are interact links?
+* **What are interact links?**
 
-* Can I use interact links with my own GitHub repo?
+Interact links are a tool developed for use with JupyterHub. These links, when clicked, will automatically down a Notebook or folder to a user's JupyterHub account. To see an example of interact links in action, try clicking on any assignment link for [Data 8](http://data8.org/sp17/).
 
-* Can I specify branches for interact links?
+* **Can I use interact links with my own GitHub repo?**
+
+* **Can I specify branches for interact links?**
 
 Yes! This is a newly added feature, you can now pull code from a specific branch. 
 
