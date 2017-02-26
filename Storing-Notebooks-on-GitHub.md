@@ -36,7 +36,7 @@ In order to push to your connector's repository, you must have the repository do
 
         git clone https://github.com/data-8/<repo_name>
 
-    For example, if your repository is called `health-connector`, you'd type:
+For example, if your repository is called `health-connector`, you'd type:
 
         git clone https://github.com/data-8/health-connector
 
@@ -46,8 +46,7 @@ After this step, you should be able to see your connector's folder at [https://d
 
         git status
 
-    (You should see something that lists the files you've changed. If your
-    changed files don't show up, ensure that they are in your repo's folder.)
+(You should see something that lists the files you've changed. If your changed files don't show up, ensure that they are in your repo's folder.)
 
         git add -A
         git commit -m "Update"
