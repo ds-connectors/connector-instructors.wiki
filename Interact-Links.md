@@ -15,6 +15,6 @@
 
   Yes! This is a newly added feature, you can now pull code from a specific branch. 
 
-## <a name="generator"></a>[Interact Link Generator](https://url-to-interact.herokuapp.com)
+## <a name="generator"></a>Interact Link Generator
 
 Copy the URL of your assignment file or folder. Make sure you're on the desired GitHub branch when copying the link. You can paste the link to the [link generator tool](https://url-to-interact.herokuapp.com) to automatically generate interact links for your assignments. 
