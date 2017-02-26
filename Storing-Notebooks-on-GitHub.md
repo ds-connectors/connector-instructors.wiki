@@ -34,11 +34,11 @@ You will then see a terminal page in the browser.
 
 In order to push to your connector's repository, you must have the repository downloaded (aka cloned). If you have not yet cloned the repository, type the below command into the terminal. The `<repo_name>` is the name of the repository for your connector. The repository names are listed at https://github.com/data-8. Once you run the below command, you will see a folder for your repository in your home directory on JupyterHub. **You do not have to repeat this step again.**
 
-    git clone https://github.com/data-8/<repo_name>
+        git clone https://github.com/data-8/<repo_name>
 
     For example, if your repository is called `health-connector`, you'd type:
 
-    git clone https://github.com/data-8/health-connector
+        git clone https://github.com/data-8/health-connector
 
 After this step, you should be able to see your connector's folder at [https://datahub.berkeley.edu](https://datahub.berkeley.edu). Create, upload, or move content (Notebooks, datasets, etc.) into the folder. For more information on creating Notebooks, see [this page](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks). For more information on storing datasets, see [this page](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets). Once you have your content in the newly created connector repository folder, you can follow the steps below on the terminal to push to GitHub. 
 
@@ -50,7 +50,7 @@ After this step, you should be able to see your connector's folder at [https://d
     changed files don't show up, ensure that they are in your repo's folder.)
 
         git add -A
-        git commit -m 'Update'
+        git commit -m "Update"
         git push origin master
 
 If the push is successful, you should be able to go [GitHub](https://github.com/data-8) and see the newly uploaded file in the connector repo. If you run into something that looks the below error, contact us on [Piazza](https://piazza.com/berkeley/other/cs97) and we will make sure you have the permissions needed.
