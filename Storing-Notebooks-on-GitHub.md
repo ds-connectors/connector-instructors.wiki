@@ -43,10 +43,9 @@ For example, if your repository is called `health-connector`, you'd type:
 After this step, you should be able to see your connector's folder at [https://datahub.berkeley.edu](https://datahub.berkeley.edu). Create, upload, or move content (Notebooks, datasets, etc.) into the folder. For more information on creating Notebooks, see [this page](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks). For more information on storing datasets, see [this page](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets). Once you have your content in the newly created connector repository folder, you can follow the steps below on the terminal to push to GitHub. 
 
         cd ~/<repo_name>
-
         git status
 
-(You should see something that lists the files you've changed. If your changed files don't show up, ensure that they are in your repo's folder.)
+You should see something that lists the files you've changed or added. If your files don't show up, ensure that they are in your repo's folder.
 
         git add -A
         git commit -m "Update"
@@ -55,6 +54,15 @@ After this step, you should be able to see your connector's folder at [https://d
 If the push is successful, you should be able to go [GitHub](https://github.com/data-8) and see the newly uploaded file in the connector repo. If you run into something that looks the below error, contact us on [Piazza](https://piazza.com/berkeley/other/cs97) and we will make sure you have the permissions needed.
 
         ERROR: Permission to data-8/some-connector.git denied
+
+Here are the above commands, consolidated. This workflow is intended for Git beginners. Git offers many additional features that are not demonstrated in these steps.
+
+        git clone https://github.com/data-8/<repo_name>
+        cd ~/<repo_name>
+        git status
+        git add -A
+        git commit -m "Update"
+        git push origin master
 
 ## <a name="resources"></a>Additional Resources
 
