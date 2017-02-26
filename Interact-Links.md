@@ -17,4 +17,4 @@
 
 ## <a name="generator"></a>Interact Link Generator
 
-You can use this [web form](https://url-to-interact.herokuapp.com) to automatically generate interact links for your assignments.
+Copy the URL of your assignment file or folder. Make sure you're on the desired GitHub branch when copying the link. You can paste the link to this [web form](https://url-to-interact.herokuapp.com) to automatically generate interact links for your assignments. 
