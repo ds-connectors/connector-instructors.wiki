@@ -12,6 +12,8 @@
    * [Introduction](https://github.com/data-8/connector-instructors/wiki/Git-and-GitHub#introduction)  
    * [Getting Access](https://github.com/data-8/connector-instructors/wiki/Git-and-GitHub#getting-access)
 * [Interact Links](https://github.com/data-8/connector-instructors/wiki/Interact-Links)
+   * [Introduction](https://github.com/data-8/connector-instructors/wiki/Interact-Links#introduction)
+   * [Interact Link Generator](https://github.com/data-8/connector-instructors/wiki/Interact-Links#generator)
 * [`datascience` Package](https://github.com/data-8/connector-instructors/wiki/datascience-Package)
 * [`connectortools` Module](https://github.com/data-8/connector-instructors/wiki/connectortools-Module)
    * [Tools](https://github.com/data-8/connector-instructors/wiki/connectortools-Module#tools)
@@ -22,6 +24,9 @@
 
 **Workflow**
 * [Sample Workflows](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)
+   * [Workflow Steps](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows#steps)
+   * [Video Walkthrough](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows#video)
+   * [Patty Frontera's Workflow](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows#patty)
 * [Installing Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)
    * [Installing New Packages](https://github.com/data-8/connector-instructors/wiki/JupyterHub#new)
    * [Pre-installed Packages](https://github.com/data-8/connector-instructors/wiki/JupyterHub#pre-installed)
@@ -43,7 +48,10 @@
    * [Direct Upload](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets#upload)
    * [Large Datasets](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets#large)
 * [Publishing Notebooks](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)
+   * [Interact Links](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks#interact)
+   * [bCourses](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks#bcourses)
 * [Submitting Notebooks](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)
+   * [bCourses](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks#bcourses)
 
 **Tips and Help**
 * [Pedagogy](https://github.com/data-8/connector-instructors/wiki/Teaching-Tips)
