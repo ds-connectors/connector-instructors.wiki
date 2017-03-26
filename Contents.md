@@ -1,3 +1,10 @@
+**General**
+* [Home](https://github.com/data-8/connector-instructors/wiki/)
+* [Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)
+* [Links](https://github.com/data-8/connector-instructors/wiki/Links)
+* [Terms and Abbreviations](https://github.com/data-8/connector-instructors/wiki/Terms-and-Abbreviations)
+* [Contacts/Support](https://github.com/data-8/connector-instructors/wiki/Contacts)
+
 **Tools**
 * [Jupyter Notebooks](https://github.com/data-8/connector-instructors/wiki/Jupyter-Notebooks)
    * [Introduction](https://github.com/data-8/connector-instructors/wiki/Jupyter-Notebooks#introduction)
@@ -54,11 +61,3 @@
    * [bCourses](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks#bcourses)
 * [Submitting Notebooks](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)
    * [bCourses](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks#bcourses)
-
-**Tips and Help**
-* [Pedagogy](https://github.com/data-8/connector-instructors/wiki/Teaching-Tips)
-* [Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)
-* [Terms and Abbreviations](https://github.com/data-8/connector-instructors/wiki/Terms-and-Abbreviations)
-* [Data 8 Weekly Summary](https://github.com/data-8/connector-instructors/wiki/Data-8-Weekly-Summary)
-* [Links](https://github.com/data-8/connector-instructors/wiki/Links)
-* [Contacts](https://github.com/data-8/connector-instructors/wiki/Contacts)
