@@ -1,7 +1,7 @@
 # General
 
 [Home](https://github.com/data-8/connector-instructors/wiki)    
-[Detailed Contents](https://github.com/data-8/connector-instructors/contents)  
+[Detailed Contents](https://github.com/data-8/connector-instructors/wiki/contents)  
 [Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)  
 [Links](https://github.com/data-8/connector-instructors/wiki/Links)  
 [Terms and Abbreviations](https://github.com/data-8/connector-instructors/wiki/Terms-and-Abbreviations)  
