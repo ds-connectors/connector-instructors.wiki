@@ -28,7 +28,7 @@
 * [Sample Workflows](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)
    * [Workflow Steps](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows#steps)
    * [Video Walkthrough](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows#video)
-   * [Patty Frontera's Workflow](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows#patty)
+   * [Patty Frontiera's Workflow](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows#patty)
 * [Installing Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)
    * [Installing New Packages](https://github.com/data-8/connector-instructors/wiki/JupyterHub#new)
    * [Pre-installed Packages](https://github.com/data-8/connector-instructors/wiki/JupyterHub#pre-installed)
