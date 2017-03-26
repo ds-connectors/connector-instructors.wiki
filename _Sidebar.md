@@ -1,21 +1,28 @@
-# Main
+# General
 
-[Home](https://github.com/data-8/connector-instructors/wiki)  
+[Home](https://github.com/data-8/connector-instructors/wiki)    
+[Detailed Contents](https://github.com/data-8/connector-instructors/contents)  
 [Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)  
+[Links](https://github.com/data-8/connector-instructors/wiki/Links)  
+[Terms and Abbreviations](https://github.com/data-8/connector-instructors/wiki/Terms-and-Abbreviations)  
 [Contacts/Support](https://github.com/data-8/connector-instructors/wiki/Contacts)  
-[Links](https://github.com/data-8/connector-instructors/wiki/Links)
 
-# Infrastructure
-[Introduction to Tools](https://github.com/data-8/connector-instructors/wiki/Introduction-to-Tools)   
-[Accessing Tools](https://github.com/data-8/connector-instructors/wiki/Accessing-Tools)      
-[Setting up a Course](https://github.com/data-8/connector-instructors/wiki/Setting-up-a-course)  
-[Course Software](https://github.com/data-8/connector-instructors/wiki/Software-Resources)  
-[Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)  
-[Course Hardware](https://github.com/data-8/connector-instructors/wiki/Hardware-Resources)  
+# Tools
 
-# Class structure
-[Workflow](https://github.com/data-8/connector-instructors/wiki/Workflow)  
-[Case Studies](https://github.com/data-8/connector-instructors/wiki/Case-Studies)  
+[Jupyter Notebooks](https://github.com/data-8/connector-instructors/wiki/Jupyter-Notebooks)  
+[JupyterHub](https://github.com/data-8/connector-instructors/wiki/JupyterHub)  
+[Git and GitHub](https://github.com/data-8/connector-instructors/wiki/Git-and-GitHub)  
+[Interact Links](https://github.com/data-8/connector-instructors/wiki/Interact-Links)  
+[`datascience` Package](https://github.com/data-8/connector-instructors/wiki/datascience-Package)  
+[`connectortools` Module](https://github.com/data-8/connector-instructors/wiki/connectortools-Module)  
+[bcourses](https://github.com/data-8/connector-instructors/wiki/bCourses)  
 
-# In progress
-[Teaching Tips](https://github.com/data-8/connector-instructors/wiki/Teaching-Tips)  
+# Worflow
+
+[Sample Workflows](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)  
+[Installing Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)  
+[Creating Notebooks](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)  
+[Storing Notebooks on GitHub](https://github.com/data-8/connector-instructors/wiki/Storing-Notebooks-on-GitHub)  
+[Storing Datasets](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets)  
+[Publishing Notebooks](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)  
+[Submitting Notebooks](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)  
