@@ -1,6 +1,6 @@
 * [Workflow Steps](#steps)
 * [Video Walkthrough](#video)
-* [Patty Frontera's Workflow](#patty)
+* [Patty Frontiera's Workflow](#patty)
 
 ## <a name="steps"></a>Workflow Steps
 
@@ -20,6 +20,6 @@ Here's a diagram of the steps.
 
 Coming soon!
 
-## <a name="patty"></a>Patty Frontera's Workflow
+## <a name="patty"></a>Patty Frontiera's Workflow
 
-Patty Frontera, a connector instructor, has written up [this document](https://github.com/data-8/geospatial-connector/blob/gh-pages/notes/new_notebook.md) on her workflow.
+Patty Frontiera, a connector instructor, has written up [this document](https://github.com/data-8/geospatial-connector/blob/gh-pages/notes/new_notebook.md) on her workflow.
