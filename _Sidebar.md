@@ -1,12 +1,14 @@
-# General
+# General Workflow
 
 [Home](https://github.com/data-8/connector-instructors/wiki)  
-[Datahub Workflow](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)    
-[Detailed Contents](https://github.com/data-8/connector-instructors/wiki/contents)  
-[Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)  
-[Links](https://github.com/data-8/connector-instructors/wiki/Links)  
-[Terms and Abbreviations](https://github.com/data-8/connector-instructors/wiki/Terms-and-Abbreviations)  
-[Contacts/Support](https://github.com/data-8/connector-instructors/wiki/Contacts)  
+[Datahub Workflow](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)
+[Installing Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)  
+[Creating Notebooks](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)  
+[Storing Notebooks on GitHub](https://github.com/data-8/connector-instructors/wiki/Storing-Notebooks-on-GitHub)  
+[Storing Datasets](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets)  
+[Publishing Notebooks](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)  
+[Submitting Notebooks](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)     
+ 
 
 # Tools
 
@@ -18,11 +20,10 @@
 [`connectortools` Module](https://github.com/data-8/connector-instructors/wiki/connectortools-Module)  
 [bcourses](https://github.com/data-8/connector-instructors/wiki/bCourses)  
 
-# Workflow
-
-[Installing Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)  
-[Creating Notebooks](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)  
-[Storing Notebooks on GitHub](https://github.com/data-8/connector-instructors/wiki/Storing-Notebooks-on-GitHub)  
-[Storing Datasets](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets)  
-[Publishing Notebooks](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)  
-[Submitting Notebooks](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)  
+# Reference 
+[Detailed Contents](https://github.com/data-8/connector-instructors/wiki/contents)  
+[Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)  
+[Links](https://github.com/data-8/connector-instructors/wiki/Links)  
+[Terms and Abbreviations](https://github.com/data-8/connector-instructors/wiki/Terms-and-Abbreviations)  
+[Contacts/Support](https://github.com/data-8/connector-instructors/wiki/Contacts) 
+ 
