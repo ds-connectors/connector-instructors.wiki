@@ -17,9 +17,9 @@
 [`connectortools` Module](https://github.com/data-8/connector-instructors/wiki/connectortools-Module)  
 [bcourses](https://github.com/data-8/connector-instructors/wiki/bCourses)  
 
-# Worflow
+# Workflow
 
-[Sample Workflows](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)  
+[Datahub Workflow](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)  
 [Installing Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)  
 [Creating Notebooks](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)  
 [Storing Notebooks on GitHub](https://github.com/data-8/connector-instructors/wiki/Storing-Notebooks-on-GitHub)  
