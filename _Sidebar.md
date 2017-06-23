@@ -1,6 +1,7 @@
 # General
 
-[Home](https://github.com/data-8/connector-instructors/wiki)    
+[Home](https://github.com/data-8/connector-instructors/wiki)  
+[Datahub Workflow](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)    
 [Detailed Contents](https://github.com/data-8/connector-instructors/wiki/contents)  
 [Program FAQ](https://github.com/data-8/connector-instructors/wiki/FAQ)  
 [Links](https://github.com/data-8/connector-instructors/wiki/Links)  
@@ -19,7 +20,6 @@
 
 # Workflow
 
-[Datahub Workflow](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)  
 [Installing Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)  
 [Creating Notebooks](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)  
 [Storing Notebooks on GitHub](https://github.com/data-8/connector-instructors/wiki/Storing-Notebooks-on-GitHub)  
