@@ -9,7 +9,7 @@
 
 * **Can I use interact links with my own GitHub repo?**
    
-   No, sorry. You must use a repo in the [data-8](https://github.com/data-8) GitHub organization.
+   Yes! Please contact us if you want to set this up. Links for repos in the [data-8](https://github.com/data-8) GitHub organization will work automatically, but we will need to do some setup for your personal repo.
 
 * **Can I specify branches for interact links?**
 
