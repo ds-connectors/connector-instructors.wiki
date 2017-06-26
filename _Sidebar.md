@@ -1,11 +1,11 @@
 # Datahub Workflow
 
-[Home](https://github.com/data-8/connector-instructors/wiki)  
+[Home](https://github.com/data-8/connector-instructors/wiki)
 [Datahub Workflow](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)
-[Creating Notebooks](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)  
-[Pushing Notebooks and Datasets to GitHub](https://github.com/data-8/connector-instructors/wiki/Storing-Notebooks-on-GitHub)  
-[Storing Datasets](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets) 
-[Distributing Notebooks](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)  
+[Creating Notebooks](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)
+[Pushing Notebooks and Datasets to GitHub](https://github.com/data-8/connector-instructors/wiki/Storing-Notebooks-on-GitHub)
+[Storing Datasets](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets)
+[Distributing Notebooks](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)
 [Submitting Notebooks](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)     
 
 
