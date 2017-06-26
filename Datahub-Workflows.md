@@ -5,7 +5,7 @@
 
 Below are the steps in the general workflow for connector courses. If you are using bCourses instead of Github, Step 2 would be to upload the assignment to bCourses and Step 3 would be to have students download it. 
 
-1. [**Create a notebook](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)
+1. [Create a notebook](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)
 2. [Push the notebook to Github.](https://github.com/data-8/connector-instructors/wiki/Storing-Notebooks-on-GitHub)
 3. [Distribute the notebook to students.](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)
 4. [Students submit their completed notebooks to you.](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)
