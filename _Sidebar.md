@@ -8,7 +8,7 @@
 [*Submitting Notebooks](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)     
 
 
-#For Advanced Users  
+# For Advanced Users  
 [Installing Python Packages](https://github.com/data-8/connector-instructors/wiki/Python-Packages)     
  
 
