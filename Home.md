@@ -4,8 +4,6 @@
 
 There are useful scripts for doing routine things, some example Jupyter notebooks, tutorials, and teaching pointers.
 
-**To navigate the guide**, follow the links to the right.
-
 **To go straight to the code**, go [here](https://github.com/data-8/connector-instructors) (or click on the `code` tab above).
 
 # Who is this for?
