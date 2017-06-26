@@ -5,7 +5,7 @@
 
 Below are the steps in the general workflow for connector courses. If you are using bCourses instead of Github, Step 2 would be to upload the assignment to bCourses and Step 3 would be to have students download it. 
 
-1. [Create a notebook.](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)
+1. [**Create a notebook](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)
 2. [Push the notebook to Github.](https://github.com/data-8/connector-instructors/wiki/Storing-Notebooks-on-GitHub)
 3. [Distribute the notebook to students.](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)
 4. [Students submit their completed notebooks to you.](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)
@@ -92,12 +92,12 @@ https://github.com/data-8/geospatial-connector
 
 - Everything it github connector repo is public access. So, don't add your answer keys unless you want to share. Put those in bCourses.
 - I recommend that you create a homework python notebook with the answers included. You can use then Chris Holgraf's script to strip out the answers and create a student version of the notebook. See this [connector-instructors github repo notebook] (https://github.com/data-8/connector-instructors/blob/master/examples/create_student_notebooks.ipynb).
-- If you need to request a new python package be added to the DS8 jupyter hub, see the [DS8 Software Resources wiki](https://github.com/data-8/connector-instructors/wiki/Software-Resources). Allow two weeks and testing time.
+- If you need to request a new python package be added to the DS8 jupyter hub, see the [DS8 Software Resources wiki](https://github.com/data-8/connector-instructors/wiki/Software-Resources). Allow two weeks and testing t
 
 
 ### TBD
 
-- How do I archive my Sp2016 repo so I can just have my Sp2017 files?
+- How do I archive my Sp2016 repo so I can just have my Sp2017 files?ime.
 
 
 
