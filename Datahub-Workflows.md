@@ -3,7 +3,7 @@
 
 ## <a name="steps"></a>Workflow Steps
 
-Below are the steps in the general workflow for connector courses. If you are using bCourses instead of Github, Step 2 would be to upload the assignment to bCourses and Step 3 would be to have students download it. 
+Below are the steps in the general workflow to start distributing content with students in class.
 
 ![Workflow](https://github.com/data-8/connector-instructors/blob/gh-pages/Datahub%20Workflow.png)
 
