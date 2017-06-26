@@ -27,7 +27,7 @@ This document describes one possible workflow for this process. See the [DS8 Con
 
 ### ASSUMPTIONS:
 
-- **Required:** I've got an account on the DS8 jupyter hub -  http://datahub.berkeley.edu. 
+- **Required:** Account with http://datahub.berkeley.edu. 
   - To test this, I open that url in a browser and make sure I can log in.
   - **If you or your student cannot login** see the [DS8 Contacts wiki](https://github.com/data-8/connector-instructors/wiki/Contacts).
   
@@ -35,8 +35,6 @@ This document describes one possible workflow for this process. See the [DS8 Con
     - My github account has the right (write) persmissions to my http://github.com/data-8 connector repository, im my case: https://github.com/data-8/geospatial-connector
     - **If you have github questions**,  see the [DS8 Contacts wiki](https://github.com/data-8/connector-instructors/wiki/Contacts).
     
-
-
 ### CREATE NEW ASSIGMENT
 
 I've got a new python notebook assignment for my students.
