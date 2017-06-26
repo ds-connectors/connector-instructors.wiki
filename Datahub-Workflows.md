@@ -11,7 +11,7 @@ Below are the steps in the general workflow for connector courses. If you are us
 4. [Students submit their completed notebooks to you.](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)
 Here's a diagram of the steps.
 
-![](connector-instructors/Datahub Workflow.png)
+![Workflow](https://github.com/data-8/connector-instructors/blob/gh-pages/Datahub%20Workflow.png)
 
 ![connector-instructor](https://cloud.githubusercontent.com/assets/2468904/12474089/f8ac3700-bfcc-11e5-988a-5f686788c4fc.png)
 
