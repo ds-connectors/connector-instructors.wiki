@@ -1,5 +1,4 @@
 * [Workflow Steps](#steps)
-* [Video Walkthrough](#video)
 * [Patty Frontiera's Workflow](#patty)
 
 ## <a name="steps"></a>Workflow Steps
