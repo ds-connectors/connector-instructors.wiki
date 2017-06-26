@@ -1,6 +1,6 @@
 # Datahub Basics
 [Home](https://github.com/data-8/connector-instructors/wiki)  
-[Datahub Workflow](https://github.com/data-8/connector-instructors/wiki/Sample-Workflows)  
+[Datahub Workflow](https://github.com/data-8/connector-instructors/wiki/Datahub-Workflows)  
 [*Creating Notebooks](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)  
 [*Pushing Notebooks/Datasets to GitHub](https://github.com/data-8/connector-instructors/wiki/Storing-Notebooks-on-GitHub)  
 [*Storing Datasets](https://github.com/data-8/connector-instructors/wiki/Storing-Datasets)  
