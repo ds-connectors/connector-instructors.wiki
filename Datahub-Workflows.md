@@ -8,8 +8,7 @@ Below are the steps in the general workflow for connector courses. If you are us
 1. [Create a notebook.](https://github.com/data-8/connector-instructors/wiki/Creating-Notebooks)
 2. [Push the notebook to Github.](https://github.com/data-8/connector-instructors/wiki/Storing-Notebooks-on-GitHub)
 3. [Distribute the notebook to students.](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)
-4. Students work on notebooks.
-5. [Students submit their completed notebooks to you.](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)
+4. [Students submit their completed notebooks to you.](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)
 
 Here's a diagram of the steps.
 
