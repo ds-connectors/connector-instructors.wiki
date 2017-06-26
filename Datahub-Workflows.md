@@ -93,11 +93,4 @@ https://github.com/data-8/geospatial-connector
 - If you need to request a new python package be added to the DS8 jupyter hub, see the [DS8 Software Resources wiki](https://github.com/data-8/connector-instructors/wiki/Software-Resources). Allow two weeks and testing t
 
 
-### TBD
-
-- How do I archive my Sp2016 repo so I can just have my Sp2017 files?ime.
-
-
-
-
 
