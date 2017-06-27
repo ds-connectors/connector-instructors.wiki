@@ -1,4 +1,9 @@
 * [Web Interface](#web)
+* [GitHub](#github)
+* [Outside Hosts](#outside)
+* [Shared Copy on JupyterHub](#jupyterhub)
+* [Direct Upload](#upload)
+* [Large Datasets](#large)
 * [Command Line](#command-line)
 * [Additional Resources](#gui-resources)
 
@@ -19,12 +24,6 @@ You will then see an option to select the branch for your changes. The default f
 Once you've gone through the above steps, you can save your changes. A set of changes in Git is called a commit. 
 
 ![commit](https://cloud.githubusercontent.com/assets/8205702/23319717/9f1fb81e-fa8c-11e6-86ae-074f2c11e9f5.png)
-
-* [GitHub](#github)
-* [Outside Hosts](#outside)
-* [Shared Copy on JupyterHub](#jupyterhub)
-* [Direct Upload](#upload)
-* [Large Datasets](#large)
 
 ## <a name="github"></a>GitHub
 
