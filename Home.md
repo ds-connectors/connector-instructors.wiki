@@ -1,12 +1,10 @@
 # Datahub Guide
 
-**This guide collects provides a basic overview of how to utilize the Datahub infrastructure that powers Data 8, Connector courses, Modules, and more**. 
+This guide collects provides a basic overview of how to utilize the Datahub infrastructure that powers Data 8, Connector courses, Modules, and more. 
 
 There are useful scripts for doing routine things, some example Jupyter notebooks, tutorials, and teaching pointers.
 
 **To go straight to the code**, go [here](https://github.com/data-8/connector-instructors) (or click on the `code` tab above).
-
-# Who is this for?
 
 This guide is for instructors and staff,  involved in the data science connector, modules, and other data science courses. The material used will be the same technology infrastructure as the Foundations (Data 8) course.
 
