@@ -8,8 +8,7 @@ There are useful scripts for doing routine things, some example Jupyter notebook
 
 # Who is this for?
 
-This guide is for connector associates (CAs) and interested connector instructors and course staff who want to create
-material that uses the same technology infrastructure as the Foundations (Data 8) course.
+This guide is for instructors and staff,  involved in the data science connector, modules, and other data science courses. The material used will be the same technology infrastructure as the Foundations (Data 8) course.
 
 Specifically, if you want to use [Jupyter notebooks][ipython] and
 optionally the [`datascience`][datascience] package (in python) in your course, this
@@ -18,7 +17,7 @@ guide is for you.
 [ipython]: http://ipython.org/notebook.html
 [datascience]: https://github.com/data-8/datascience
 
-This guide may also become the home for other info for connector instructors, such as tips on working with your connector associates (CAs).
+This guide may also become the home for other info for connector instructors, such as tips on working with your Connector Associates (CAs).
 
 # Code and Notebooks for Connector Courses
 In addition to the resources in this wiki, there is also a codebase that is meant to be useful for connector instructors. This currently includes three things:
