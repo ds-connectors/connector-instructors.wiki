@@ -2,7 +2,7 @@
 
 ## <a name="steps"></a>Workflow Steps
 
-Below are the steps in the general workflow to start distributing content with students in class.
+Below are the steps in the general workflow to start distributing content with students in the class. Datahub runs on Jupyterhub and leverages Jupyter Notebooks, Github, Interact Links to create, store, and distribute notebooks in data science courses. 
 
 ![Workflow](https://github.com/data-8/connector-instructors/blob/gh-pages/Datahub%20Workflow.png)
 
