@@ -12,23 +12,18 @@ Below are the steps in the general workflow to start distributing content with s
 3. [Distribute the notebook to students.](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)
 4. [Students submit their completed notebooks to you.](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)
 
+## <a name="patty"></a>One Page Workflow
 
+Derived from [Patty's workflow](https://github.com/data-8/geospatial-connector/blob/gh-pages/notes/new_notebook.md) on her workflow.
 
-## <a name="patty"></a>Patty Frontiera's Workflow
-
-Patty Frontiera, a connector instructor, has written up [this document](https://github.com/data-8/geospatial-connector/blob/gh-pages/notes/new_notebook.md) on her workflow.
-
-## How to add a new python notebook to the DS8 Jupyter Hub for my connector class
-
-*Patty Frontiera (pfrontiera@berkeley.edu),  last updated 01/23/2017*
+## How to add a new Python notebook to the DataHub
 
 This document describes one possible workflow for this process. See the [DS8 Connector-Instructors Workflow Wiki for another](https://github.com/data-8/connector-instructors/wiki/Workflow).
-
 
 ### ASSUMPTIONS:
 
 - **Required:** Account with http://datahub.berkeley.edu. 
-  - To test this, I open that url in a browser and make sure I can log in.
+  - To test this, I open that URL in a browser and make sure I can log in.
   - Have a Github account & Github Desktop App
   - **If you or your student cannot login** see the [DS8 Contacts wiki](https://github.com/data-8/connector-instructors/wiki/Contacts).
     - My github account has the right (write) persmissions to my http://github.com/data-8 connector repository, im my case: https://github.com/data-8/geospatial-connector
@@ -36,9 +31,7 @@ This document describes one possible workflow for this process. See the [DS8 Con
     
 ### CREATE NEW ASSIGMENT
 
-I've got a new python notebook assignment for my students.
-
-1. I login to my account on the DS8 jupyter hub.
+1. I log in to my account on the Datahub.
 2. I create a new notebook for my students or I upload one that I've created on my computer.
   * Once I'm logged in I can click on the `upload` button to upload files or `New > folder` to create a new folder for my assignment.
 
@@ -81,7 +74,6 @@ https://github.com/data-8/geospatial-connector
   * http://datahub.berkeley.edu/user-redirect/interact?repo=geospatial-connector&path=drafts1/geoparsing
 
 9. And then I run the whole notebook again to make sure it didn't mess up.
-
 
 ### Tips
 
