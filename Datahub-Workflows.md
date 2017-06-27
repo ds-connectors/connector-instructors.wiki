@@ -29,9 +29,8 @@ This document describes one possible workflow for this process. See the [DS8 Con
 
 - **Required:** Account with http://datahub.berkeley.edu. 
   - To test this, I open that url in a browser and make sure I can log in.
+  - Have a Github account & Github Desktop App
   - **If you or your student cannot login** see the [DS8 Contacts wiki](https://github.com/data-8/connector-instructors/wiki/Contacts).
-  
-- **Optional:** I've got a github account.
     - My github account has the right (write) persmissions to my http://github.com/data-8 connector repository, im my case: https://github.com/data-8/geospatial-connector
     - **If you have github questions**,  see the [DS8 Contacts wiki](https://github.com/data-8/connector-instructors/wiki/Contacts).
     
@@ -45,7 +44,8 @@ I've got a new python notebook assignment for my students.
 
 3. I upload any data files I need into the same jupyter folder (keeps things simple).
 4. I run my notebook in the jupyter hub to make sure it works. 
-  * **THIS STEP IS ESSENTIAL** as your local python environment may not be the same as that on the data8 jupyter hub.
+ 
+**THIS STEP IS ESSENTIAL** as your local python environment may not be the same as that on the data8 jupyter hub.
 
 5. I clear all outputs from my notebook to reduce the file size (Cell > All outputs > Clear).
 
@@ -53,15 +53,12 @@ I've got a new python notebook assignment for my students.
 
 
 ### ADD NEW ASSIGNMENT TO GITHUB
+You can download your notebook & data files and create a zipfile that you add to a bCourses assignment. 
+If you do this, your students need to download it from bCourses and upload it to the DS8 jupyter hub. Using github makes the process of opening a new notebook in the Jupyter hub as easy as opening a url. But it creates more work for you.
 
-This step is not essential. You can download your notebook & data files and create a zipfile that you add to a bCourses assignment. 
-If you do this, your students need to download it from bCourses and upload it to the DS8 jupyter hub. Using github makes 
-the process of opening a new notebook in the jupyter hub as easy as opening a url. But it creates more work for you.
+The process below is one of the easiest ways to add notebooks to your connector github repo.
 
-The process below is one of the easiest ways to add notebooks to your connector github repo but it is not the only way.
-
-
-1. To add my assignment to github, I open my connector github repostitory site in my web browser, for me:
+1. To add my assignment to github, I open my connector Github repository site in my web browser, for me:
 https://github.com/data-8/geospatial-connector
 
 2. I create a new folder for my assignment, eg `hw1/readme.md` by clicking on the `Create new file` button and adding `hw1/`. 
