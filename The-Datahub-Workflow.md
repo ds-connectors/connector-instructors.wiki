@@ -1,5 +1,4 @@
 * [Workflow Steps](#steps)
-* [Patty Frontiera's Workflow](#patty)
 
 ## <a name="steps"></a>Workflow Steps
 
