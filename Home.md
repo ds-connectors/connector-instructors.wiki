@@ -1,21 +1,18 @@
 # Datahub Guide
 
-This guide collects provides a basic overview of how to utilize the Datahub infrastructure that powers Data 8, Connector courses, Modules, and more. 
-
-There are useful scripts for doing routine things, some example Jupyter notebooks, tutorials, and teaching pointers.
+This guide collects provides a basic overview of how to utilize the Datahub infrastructure that powers Data 8, Connectors, Modules, and more. There are useful scripts for doing routine things, some example Jupyter notebooks, tutorials, and teaching pointers.
 
 **To go straight to the code**, go [here](https://github.com/data-8/connector-instructors) (or click on the `code` tab above).
 
 This guide is for instructors and staff,  involved in the data science connector, modules, and other data science courses. The material used will be the same technology infrastructure as the Foundations (Data 8) course.
 
 Specifically, if you want to use [Jupyter notebooks][ipython] and
-optionally the [`datascience`][datascience] package (in python) in your course, this
-guide is for you.
+optionally the [`datascience`][datascience] package (in python) in your course, this guide is for you.
 
 [ipython]: http://ipython.org/notebook.html
 [datascience]: https://github.com/data-8/datascience
 
-This guide may also become the home for other info for connector instructors, such as tips on working with your Connector Associates (CAs).
+This guide may also become the home for other info for connector instructors, such as tips on working with your Connector Assistants (CAs).
 
 # Code and Notebooks for Connector Courses
 In addition to the resources in this wiki, there is also a codebase that is meant to be useful for connector instructors. This currently includes three things:
