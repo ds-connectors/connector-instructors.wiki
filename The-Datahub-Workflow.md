@@ -1,5 +1,3 @@
-* [Workflow Steps](#steps)
-
 ## <a name="steps"></a>Workflow Steps
 
 Below are the steps in the general workflow to start distributing content with students in the class. Datahub runs on Jupyterhub and leverages Jupyter Notebooks, Github, Interact Links to create, store, and distribute notebooks in data science courses. 
@@ -11,11 +9,9 @@ Below are the steps in the general workflow to start distributing content with s
 3. [Distribute the notebook to students.](https://github.com/data-8/connector-instructors/wiki/Publishing-Notebooks)
 4. [Students submit their completed notebooks to you.](https://github.com/data-8/connector-instructors/wiki/Submitting-Notebooks)
 
-## <a name="patty"></a>One Page Workflow
-
 Derived from [Patty's workflow](https://github.com/data-8/geospatial-connector/blob/gh-pages/notes/new_notebook.md) on her workflow.
 
-## How to add a new Python notebook to the DataHub
+## 1. How to Create a new Python notebook in DataHub
 
 This document describes one possible workflow for this process. See the [DS8 Connector-Instructors Workflow Wiki for another](https://github.com/data-8/connector-instructors/wiki/Workflow).
 
@@ -42,7 +38,6 @@ This document describes one possible workflow for this process. See the [DS8 Con
 5. I clear all outputs from my notebook to reduce the file size (Cell > All outputs > Clear).
 
 6. I download my notebook if I have made any changes.
-
 
 ### ADD NEW ASSIGNMENT TO GITHUB
 You can download your notebook & data files and create a zipfile that you add to a bCourses assignment. 
